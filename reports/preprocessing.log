@@ -34,3 +34,11 @@
 2027-01-01 03:19:25 | INFO     | arthnirikshan.files | Saved Parquet: pos_cash_features.parquet (337252 rows x 9 cols, 4.62 MB)
 2027-01-01 03:19:25 | INFO     | arthnirikshan.credit_card | Processing credit_card_balance.csv in chunks (chunksize=250000)...
 2027-01-01 03:19:27 | INFO     | arthnirikshan.credit_card |   credit_card_balance processed 10 chunks...
+2027-01-01 03:19:28 | INFO     | arthnirikshan.credit_card | Credit card processing complete: (103558, 14)
+2027-01-01 03:19:29 | INFO     | arthnirikshan.files | Saved Parquet: credit_card_features.parquet (103558 rows x 14 cols, 4.14 MB)
+2027-01-01 03:19:29 | INFO     | arthnirikshan.feature_engineering | Merged 'bureau' (38 cols) -> train=(307511, 176), test=(48744, 175)
+2027-01-01 03:19:29 | INFO     | arthnirikshan.feature_engineering | Merged 'previous_application' (15 cols) -> train=(307511, 191), test=(48744, 190)
+2027-01-01 03:19:29 | INFO     | arthnirikshan.feature_engineering | Merged 'installments_payments' (10 cols) -> train=(307511, 201), test=(48744, 200)
+2027-01-01 03:19:29 | INFO     | arthnirikshan.feature_engineering | Merged 'POS_CASH_balance' (8 cols) -> train=(307511, 209), test=(48744, 208)
+2027-01-01 03:19:29 | INFO     | arthnirikshan.feature_engineering | Merged 'credit_card_balance' (13 cols) -> train=(307511, 222), test=(48744, 221)
+2027-01-01 03:19:32 | INFO     | arthnirikshan.files | Saved Parquet: train_final.parquet (307511 rows x 222 cols, 71.66 MB)
