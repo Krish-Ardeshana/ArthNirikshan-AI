@@ -42,3 +42,7 @@
 2027-01-01 03:19:29 | INFO     | arthnirikshan.feature_engineering | Merged 'POS_CASH_balance' (8 cols) -> train=(307511, 209), test=(48744, 208)
 2027-01-01 03:19:29 | INFO     | arthnirikshan.feature_engineering | Merged 'credit_card_balance' (13 cols) -> train=(307511, 222), test=(48744, 221)
 2027-01-01 03:19:32 | INFO     | arthnirikshan.files | Saved Parquet: train_final.parquet (307511 rows x 222 cols, 71.66 MB)
+2027-01-01 03:19:32 | INFO     | arthnirikshan.files | Saved Parquet: test_final.parquet (48744 rows x 221 cols, 13.22 MB)
+2027-01-01 03:19:32 | INFO     | arthnirikshan | Saved feature dictionary (222 entries) to C:\soni\ArthNirikshan-AI\reports\feature_dictionary.csv
+2027-01-01 03:19:32 | INFO     | arthnirikshan.validation | All 12 data validation checks PASSED.
+2027-01-01 03:19:32 | INFO     | arthnirikshan | Phase 2 complete in 39.17s. Reports saved to C:\soni\ArthNirikshan-AI\reports

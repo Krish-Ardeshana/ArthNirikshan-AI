@@ -1,0 +1,115 @@
+{
+  "project": "ArthNirikshan AI",
+  "phase": "Phase 2: Data Preprocessing & Feature Engineering",
+  "generated_at_utc": "2026-12-31T21:49:32.885759+00:00",
+  "total_duration_seconds": 39.17,
+  "stage_timings_seconds": {
+    "application": 4.16,
+    "bureau_and_balance": 10.51,
+    "previous_application": 2.21,
+    "installments": 7.61,
+    "pos_cash": 7.3,
+    "credit_card": 3.55,
+    "integration": 3.66
+  },
+  "memory_usage_mb": {
+    "train_final": 283.87,
+    "test_final": 44.93
+  },
+  "feature_counts_by_source": {
+    "application": 137,
+    "bureau": 38,
+    "previous_application": 15,
+    "credit_card_balance": 13,
+    "installments_payments": 10,
+    "POS_CASH_balance": 8,
+    "application_train": 1
+  },
+  "application_quality_notes": {
+    "constant_columns": [],
+    "high_missing_columns_gt_50pct": {
+      "COMMONAREA_AVG": 69.87,
+      "COMMONAREA_MEDI": 69.87,
+      "COMMONAREA_MODE": 69.87,
+      "NONLIVINGAPARTMENTS_AVG": 69.43,
+      "NONLIVINGAPARTMENTS_MODE": 69.43,
+      "NONLIVINGAPARTMENTS_MEDI": 69.43,
+      "FONDKAPREMONT_MODE": 68.39,
+      "LIVINGAPARTMENTS_AVG": 68.35,
+      "LIVINGAPARTMENTS_MODE": 68.35,
+      "LIVINGAPARTMENTS_MEDI": 68.35,
+      "FLOORSMIN_MODE": 67.85,
+      "FLOORSMIN_MEDI": 67.85,
+      "FLOORSMIN_AVG": 67.85,
+      "YEARS_BUILD_MODE": 66.5,
+      "YEARS_BUILD_MEDI": 66.5,
+      "YEARS_BUILD_AVG": 66.5,
+      "OWN_CAR_AGE": 65.99,
+      "LANDAREA_MODE": 59.38,
+      "LANDAREA_MEDI": 59.38,
+      "LANDAREA_AVG": 59.38,
+      "BASEMENTAREA_MODE": 58.52,
+      "BASEMENTAREA_AVG": 58.52,
+      "BASEMENTAREA_MEDI": 58.52,
+      "EXT_SOURCE_1": 56.38,
+      "NONLIVINGAREA_MEDI": 55.18,
+      "NONLIVINGAREA_AVG": 55.18,
+      "NONLIVINGAREA_MODE": 55.18,
+      "ELEVATORS_AVG": 53.3,
+      "ELEVATORS_MODE": 53.3,
+      "ELEVATORS_MEDI": 53.3,
+      "WALLSMATERIAL_MODE": 50.84,
+      "APARTMENTS_MEDI": 50.75,
+      "APARTMENTS_AVG": 50.75,
+      "APARTMENTS_MODE": 50.75,
+      "ENTRANCES_AVG": 50.35,
+      "ENTRANCES_MODE": 50.35,
+      "ENTRANCES_MEDI": 50.35,
+      "LIVINGAREA_MODE": 50.19,
+      "LIVINGAREA_AVG": 50.19,
+      "LIVINGAREA_MEDI": 50.19,
+      "HOUSETYPE_MODE": 50.18
+    },
+    "total_columns_with_missing": 79,
+    "categorical_columns_count": 16,
+    "train_shape": [
+      307511,
+      138
+    ],
+    "test_shape": [
+      48744,
+      137
+    ]
+  },
+  "validation": {
+    "status": "PASSED",
+    "checks": {
+      "train_row_count_match": true,
+      "test_row_count_match": true,
+      "train_sk_id_curr_unique": true,
+      "test_sk_id_curr_unique": true,
+      "target_present_in_train": true,
+      "target_absent_in_test": true,
+      "target_valid_values_0_1": true,
+      "train_test_feature_consistency": true,
+      "no_duplicate_feature_names": true,
+      "no_infinite_values": true,
+      "all_processed_parquet_exist": true,
+      "raw_csv_files_unchanged": true
+    },
+    "summary": {
+      "train_shape": [
+        307511,
+        222
+      ],
+      "test_shape": [
+        48744,
+        221
+      ],
+      "train_columns_with_missing": 163,
+      "test_columns_with_missing": 157
+    },
+    "errors": [],
+    "notes": []
+  }
+}
