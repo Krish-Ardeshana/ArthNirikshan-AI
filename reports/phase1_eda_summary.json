@@ -1,0 +1,124 @@
+{
+  "project": "ArthNirikshan AI",
+  "dataset_dimensions": {
+    "application_train": {
+      "rows": 307511,
+      "columns": 122
+    },
+    "application_test": {
+      "rows": 48744,
+      "columns": 121
+    }
+  },
+  "target_distribution": {
+    "class_0_count": 282686,
+    "class_0_pct": 91.93,
+    "class_1_count": 24825,
+    "class_1_pct": 8.07,
+    "imbalance_ratio_0_to_1": 11.39
+  },
+  "missing_values_summary": {
+    "columns_with_missing": 67,
+    "columns_above_50pct_missing": 41,
+    "top_5_missing": [
+      {
+        "column": "COMMONAREA_MEDI",
+        "missing_pct": 69.87
+      },
+      {
+        "column": "COMMONAREA_MODE",
+        "missing_pct": 69.87
+      },
+      {
+        "column": "COMMONAREA_AVG",
+        "missing_pct": 69.87
+      },
+      {
+        "column": "NONLIVINGAPARTMENTS_MODE",
+        "missing_pct": 69.43
+      },
+      {
+        "column": "NONLIVINGAPARTMENTS_MEDI",
+        "missing_pct": 69.43
+      }
+    ]
+  },
+  "key_correlations_with_target": {
+    "top_negative": {
+      "EXT_SOURCE_3": -0.1789,
+      "EXT_SOURCE_2": -0.1605,
+      "EXT_SOURCE_1": -0.1553,
+      "DAYS_EMPLOYED": -0.0449,
+      "FLOORSMAX_AVG": -0.044
+    },
+    "top_positive": {
+      "DAYS_BIRTH": 0.0782,
+      "REGION_RATING_CLIENT_W_CITY": 0.0609,
+      "REGION_RATING_CLIENT": 0.0589,
+      "DAYS_LAST_PHONE_CHANGE": 0.0552,
+      "DAYS_ID_PUBLISH": 0.0515
+    }
+  },
+  "data_quality_issues": [
+    "DAYS_EMPLOYED contains 55,374 sentinel values (365243).",
+    "67 of 122 columns in application_train have missing values.",
+    "Strong class imbalance (91.93% vs 8.07%).",
+    "Extreme right-skew/outliers in AMT_INCOME_TOTAL (retained for domain modeling)."
+  ],
+  "auxiliary_datasets": [
+    {
+      "file": "bureau.csv",
+      "rows": 1716428,
+      "columns": 17,
+      "key_columns": "SK_ID_CURR, SK_ID_BUREAU",
+      "unique_SK_ID_CURR": 305811,
+      "avg_rows_per_curr": 5.61
+    },
+    {
+      "file": "bureau_balance.csv",
+      "rows": 27299925,
+      "columns": 3,
+      "key_columns": "SK_ID_BUREAU",
+      "unique_SK_ID_CURR": null,
+      "avg_rows_per_curr": null
+    },
+    {
+      "file": "previous_application.csv",
+      "rows": 1670214,
+      "columns": 37,
+      "key_columns": "SK_ID_CURR, SK_ID_PREV",
+      "unique_SK_ID_CURR": 338857,
+      "avg_rows_per_curr": 4.93
+    },
+    {
+      "file": "installments_payments.csv",
+      "rows": 13605401,
+      "columns": 8,
+      "key_columns": "SK_ID_CURR, SK_ID_PREV",
+      "unique_SK_ID_CURR": 339587,
+      "avg_rows_per_curr": 40.06
+    },
+    {
+      "file": "POS_CASH_balance.csv",
+      "rows": 10001358,
+      "columns": 8,
+      "key_columns": "SK_ID_CURR, SK_ID_PREV",
+      "unique_SK_ID_CURR": 337252,
+      "avg_rows_per_curr": 29.66
+    },
+    {
+      "file": "credit_card_balance.csv",
+      "rows": 3840312,
+      "columns": 23,
+      "key_columns": "SK_ID_CURR, SK_ID_PREV",
+      "unique_SK_ID_CURR": 103558,
+      "avg_rows_per_curr": 37.08
+    }
+  ],
+  "feature_engineering_opportunities": [
+    "Credit-to-income, annuity-to-income, and credit-to-goods-price ratios.",
+    "Aggregations (mean, max, min, count, trend) from bureau, previous_application, installments_payments, POS_CASH_balance, and credit_card_balance grouped by SK_ID_CURR.",
+    "Missingness indicators and composite statistics (mean/std/min/max) across EXT_SOURCE_1/2/3.",
+    "Age in years and cleaned employment duration (handling 365243 sentinel explicitly)."
+  ]
+}

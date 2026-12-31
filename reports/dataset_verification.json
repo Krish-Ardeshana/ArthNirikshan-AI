@@ -1,0 +1,811 @@
+{
+  "project": "ArthNirikshan AI",
+  "generated_at_utc": "2026-12-31T21:03:16.847293+00:00",
+  "raw_data_dir": "C:\\soni\\ArthNirikshan-AI\\data\\raw",
+  "overall_status": "PASSED",
+  "integrity_checks": {
+    "all_required_files_present": true,
+    "missing_required_files": [],
+    "target_present_in_train": true,
+    "target_absent_in_test": true,
+    "train_sk_id_curr_unique": true,
+    "test_sk_id_curr_unique": true
+  },
+  "files": {
+    "application_train.csv": {
+      "filename": "application_train.csv",
+      "exists": true,
+      "size_bytes": 166133370,
+      "size_mb": 158.44,
+      "encoding": "utf-8",
+      "rows": 307511,
+      "columns_count": 122,
+      "columns": [
+        "SK_ID_CURR",
+        "TARGET",
+        "NAME_CONTRACT_TYPE",
+        "CODE_GENDER",
+        "FLAG_OWN_CAR",
+        "FLAG_OWN_REALTY",
+        "CNT_CHILDREN",
+        "AMT_INCOME_TOTAL",
+        "AMT_CREDIT",
+        "AMT_ANNUITY",
+        "AMT_GOODS_PRICE",
+        "NAME_TYPE_SUITE",
+        "NAME_INCOME_TYPE",
+        "NAME_EDUCATION_TYPE",
+        "NAME_FAMILY_STATUS",
+        "NAME_HOUSING_TYPE",
+        "REGION_POPULATION_RELATIVE",
+        "DAYS_BIRTH",
+        "DAYS_EMPLOYED",
+        "DAYS_REGISTRATION",
+        "DAYS_ID_PUBLISH",
+        "OWN_CAR_AGE",
+        "FLAG_MOBIL",
+        "FLAG_EMP_PHONE",
+        "FLAG_WORK_PHONE",
+        "FLAG_CONT_MOBILE",
+        "FLAG_PHONE",
+        "FLAG_EMAIL",
+        "OCCUPATION_TYPE",
+        "CNT_FAM_MEMBERS",
+        "REGION_RATING_CLIENT",
+        "REGION_RATING_CLIENT_W_CITY",
+        "WEEKDAY_APPR_PROCESS_START",
+        "HOUR_APPR_PROCESS_START",
+        "REG_REGION_NOT_LIVE_REGION",
+        "REG_REGION_NOT_WORK_REGION",
+        "LIVE_REGION_NOT_WORK_REGION",
+        "REG_CITY_NOT_LIVE_CITY",
+        "REG_CITY_NOT_WORK_CITY",
+        "LIVE_CITY_NOT_WORK_CITY",
+        "ORGANIZATION_TYPE",
+        "EXT_SOURCE_1",
+        "EXT_SOURCE_2",
+        "EXT_SOURCE_3",
+        "APARTMENTS_AVG",
+        "BASEMENTAREA_AVG",
+        "YEARS_BEGINEXPLUATATION_AVG",
+        "YEARS_BUILD_AVG",
+        "COMMONAREA_AVG",
+        "ELEVATORS_AVG",
+        "ENTRANCES_AVG",
+        "FLOORSMAX_AVG",
+        "FLOORSMIN_AVG",
+        "LANDAREA_AVG",
+        "LIVINGAPARTMENTS_AVG",
+        "LIVINGAREA_AVG",
+        "NONLIVINGAPARTMENTS_AVG",
+        "NONLIVINGAREA_AVG",
+        "APARTMENTS_MODE",
+        "BASEMENTAREA_MODE",
+        "YEARS_BEGINEXPLUATATION_MODE",
+        "YEARS_BUILD_MODE",
+        "COMMONAREA_MODE",
+        "ELEVATORS_MODE",
+        "ENTRANCES_MODE",
+        "FLOORSMAX_MODE",
+        "FLOORSMIN_MODE",
+        "LANDAREA_MODE",
+        "LIVINGAPARTMENTS_MODE",
+        "LIVINGAREA_MODE",
+        "NONLIVINGAPARTMENTS_MODE",
+        "NONLIVINGAREA_MODE",
+        "APARTMENTS_MEDI",
+        "BASEMENTAREA_MEDI",
+        "YEARS_BEGINEXPLUATATION_MEDI",
+        "YEARS_BUILD_MEDI",
+        "COMMONAREA_MEDI",
+        "ELEVATORS_MEDI",
+        "ENTRANCES_MEDI",
+        "FLOORSMAX_MEDI",
+        "FLOORSMIN_MEDI",
+        "LANDAREA_MEDI",
+        "LIVINGAPARTMENTS_MEDI",
+        "LIVINGAREA_MEDI",
+        "NONLIVINGAPARTMENTS_MEDI",
+        "NONLIVINGAREA_MEDI",
+        "FONDKAPREMONT_MODE",
+        "HOUSETYPE_MODE",
+        "TOTALAREA_MODE",
+        "WALLSMATERIAL_MODE",
+        "EMERGENCYSTATE_MODE",
+        "OBS_30_CNT_SOCIAL_CIRCLE",
+        "DEF_30_CNT_SOCIAL_CIRCLE",
+        "OBS_60_CNT_SOCIAL_CIRCLE",
+        "DEF_60_CNT_SOCIAL_CIRCLE",
+        "DAYS_LAST_PHONE_CHANGE",
+        "FLAG_DOCUMENT_2",
+        "FLAG_DOCUMENT_3",
+        "FLAG_DOCUMENT_4",
+        "FLAG_DOCUMENT_5",
+        "FLAG_DOCUMENT_6",
+        "FLAG_DOCUMENT_7",
+        "FLAG_DOCUMENT_8",
+        "FLAG_DOCUMENT_9",
+        "FLAG_DOCUMENT_10",
+        "FLAG_DOCUMENT_11",
+        "FLAG_DOCUMENT_12",
+        "FLAG_DOCUMENT_13",
+        "FLAG_DOCUMENT_14",
+        "FLAG_DOCUMENT_15",
+        "FLAG_DOCUMENT_16",
+        "FLAG_DOCUMENT_17",
+        "FLAG_DOCUMENT_18",
+        "FLAG_DOCUMENT_19",
+        "FLAG_DOCUMENT_20",
+        "FLAG_DOCUMENT_21",
+        "AMT_REQ_CREDIT_BUREAU_HOUR",
+        "AMT_REQ_CREDIT_BUREAU_DAY",
+        "AMT_REQ_CREDIT_BUREAU_WEEK",
+        "AMT_REQ_CREDIT_BUREAU_MON",
+        "AMT_REQ_CREDIT_BUREAU_QRT",
+        "AMT_REQ_CREDIT_BUREAU_YEAR"
+      ],
+      "total_missing_cells": 9152465,
+      "overall_missing_pct": 24.3959,
+      "columns_with_missing": 67,
+      "top_missing_columns": [
+        {
+          "column": "COMMONAREA_MEDI",
+          "missing_count": 214865,
+          "missing_pct": 69.87
+        },
+        {
+          "column": "COMMONAREA_MODE",
+          "missing_count": 214865,
+          "missing_pct": 69.87
+        },
+        {
+          "column": "COMMONAREA_AVG",
+          "missing_count": 214865,
+          "missing_pct": 69.87
+        },
+        {
+          "column": "NONLIVINGAPARTMENTS_MODE",
+          "missing_count": 213514,
+          "missing_pct": 69.43
+        },
+        {
+          "column": "NONLIVINGAPARTMENTS_MEDI",
+          "missing_count": 213514,
+          "missing_pct": 69.43
+        },
+        {
+          "column": "NONLIVINGAPARTMENTS_AVG",
+          "missing_count": 213514,
+          "missing_pct": 69.43
+        },
+        {
+          "column": "FONDKAPREMONT_MODE",
+          "missing_count": 210295,
+          "missing_pct": 68.39
+        },
+        {
+          "column": "LIVINGAPARTMENTS_AVG",
+          "missing_count": 210199,
+          "missing_pct": 68.35
+        },
+        {
+          "column": "LIVINGAPARTMENTS_MEDI",
+          "missing_count": 210199,
+          "missing_pct": 68.35
+        },
+        {
+          "column": "LIVINGAPARTMENTS_MODE",
+          "missing_count": 210199,
+          "missing_pct": 68.35
+        }
+      ],
+      "has_sk_id_curr": true,
+      "unique_sk_id_curr": 307511,
+      "duplicate_sk_id_curr_rows": 0,
+      "optional": false
+    },
+    "application_test.csv": {
+      "filename": "application_test.csv",
+      "exists": true,
+      "size_bytes": 26567651,
+      "size_mb": 25.34,
+      "encoding": "utf-8",
+      "rows": 48744,
+      "columns_count": 121,
+      "columns": [
+        "SK_ID_CURR",
+        "NAME_CONTRACT_TYPE",
+        "CODE_GENDER",
+        "FLAG_OWN_CAR",
+        "FLAG_OWN_REALTY",
+        "CNT_CHILDREN",
+        "AMT_INCOME_TOTAL",
+        "AMT_CREDIT",
+        "AMT_ANNUITY",
+        "AMT_GOODS_PRICE",
+        "NAME_TYPE_SUITE",
+        "NAME_INCOME_TYPE",
+        "NAME_EDUCATION_TYPE",
+        "NAME_FAMILY_STATUS",
+        "NAME_HOUSING_TYPE",
+        "REGION_POPULATION_RELATIVE",
+        "DAYS_BIRTH",
+        "DAYS_EMPLOYED",
+        "DAYS_REGISTRATION",
+        "DAYS_ID_PUBLISH",
+        "OWN_CAR_AGE",
+        "FLAG_MOBIL",
+        "FLAG_EMP_PHONE",
+        "FLAG_WORK_PHONE",
+        "FLAG_CONT_MOBILE",
+        "FLAG_PHONE",
+        "FLAG_EMAIL",
+        "OCCUPATION_TYPE",
+        "CNT_FAM_MEMBERS",
+        "REGION_RATING_CLIENT",
+        "REGION_RATING_CLIENT_W_CITY",
+        "WEEKDAY_APPR_PROCESS_START",
+        "HOUR_APPR_PROCESS_START",
+        "REG_REGION_NOT_LIVE_REGION",
+        "REG_REGION_NOT_WORK_REGION",
+        "LIVE_REGION_NOT_WORK_REGION",
+        "REG_CITY_NOT_LIVE_CITY",
+        "REG_CITY_NOT_WORK_CITY",
+        "LIVE_CITY_NOT_WORK_CITY",
+        "ORGANIZATION_TYPE",
+        "EXT_SOURCE_1",
+        "EXT_SOURCE_2",
+        "EXT_SOURCE_3",
+        "APARTMENTS_AVG",
+        "BASEMENTAREA_AVG",
+        "YEARS_BEGINEXPLUATATION_AVG",
+        "YEARS_BUILD_AVG",
+        "COMMONAREA_AVG",
+        "ELEVATORS_AVG",
+        "ENTRANCES_AVG",
+        "FLOORSMAX_AVG",
+        "FLOORSMIN_AVG",
+        "LANDAREA_AVG",
+        "LIVINGAPARTMENTS_AVG",
+        "LIVINGAREA_AVG",
+        "NONLIVINGAPARTMENTS_AVG",
+        "NONLIVINGAREA_AVG",
+        "APARTMENTS_MODE",
+        "BASEMENTAREA_MODE",
+        "YEARS_BEGINEXPLUATATION_MODE",
+        "YEARS_BUILD_MODE",
+        "COMMONAREA_MODE",
+        "ELEVATORS_MODE",
+        "ENTRANCES_MODE",
+        "FLOORSMAX_MODE",
+        "FLOORSMIN_MODE",
+        "LANDAREA_MODE",
+        "LIVINGAPARTMENTS_MODE",
+        "LIVINGAREA_MODE",
+        "NONLIVINGAPARTMENTS_MODE",
+        "NONLIVINGAREA_MODE",
+        "APARTMENTS_MEDI",
+        "BASEMENTAREA_MEDI",
+        "YEARS_BEGINEXPLUATATION_MEDI",
+        "YEARS_BUILD_MEDI",
+        "COMMONAREA_MEDI",
+        "ELEVATORS_MEDI",
+        "ENTRANCES_MEDI",
+        "FLOORSMAX_MEDI",
+        "FLOORSMIN_MEDI",
+        "LANDAREA_MEDI",
+        "LIVINGAPARTMENTS_MEDI",
+        "LIVINGAREA_MEDI",
+        "NONLIVINGAPARTMENTS_MEDI",
+        "NONLIVINGAREA_MEDI",
+        "FONDKAPREMONT_MODE",
+        "HOUSETYPE_MODE",
+        "TOTALAREA_MODE",
+        "WALLSMATERIAL_MODE",
+        "EMERGENCYSTATE_MODE",
+        "OBS_30_CNT_SOCIAL_CIRCLE",
+        "DEF_30_CNT_SOCIAL_CIRCLE",
+        "OBS_60_CNT_SOCIAL_CIRCLE",
+        "DEF_60_CNT_SOCIAL_CIRCLE",
+        "DAYS_LAST_PHONE_CHANGE",
+        "FLAG_DOCUMENT_2",
+        "FLAG_DOCUMENT_3",
+        "FLAG_DOCUMENT_4",
+        "FLAG_DOCUMENT_5",
+        "FLAG_DOCUMENT_6",
+        "FLAG_DOCUMENT_7",
+        "FLAG_DOCUMENT_8",
+        "FLAG_DOCUMENT_9",
+        "FLAG_DOCUMENT_10",
+        "FLAG_DOCUMENT_11",
+        "FLAG_DOCUMENT_12",
+        "FLAG_DOCUMENT_13",
+        "FLAG_DOCUMENT_14",
+        "FLAG_DOCUMENT_15",
+        "FLAG_DOCUMENT_16",
+        "FLAG_DOCUMENT_17",
+        "FLAG_DOCUMENT_18",
+        "FLAG_DOCUMENT_19",
+        "FLAG_DOCUMENT_20",
+        "FLAG_DOCUMENT_21",
+        "AMT_REQ_CREDIT_BUREAU_HOUR",
+        "AMT_REQ_CREDIT_BUREAU_DAY",
+        "AMT_REQ_CREDIT_BUREAU_WEEK",
+        "AMT_REQ_CREDIT_BUREAU_MON",
+        "AMT_REQ_CREDIT_BUREAU_QRT",
+        "AMT_REQ_CREDIT_BUREAU_YEAR"
+      ],
+      "total_missing_cells": 1404419,
+      "overall_missing_pct": 23.8117,
+      "columns_with_missing": 64,
+      "top_missing_columns": [
+        {
+          "column": "COMMONAREA_AVG",
+          "missing_count": 33495,
+          "missing_pct": 68.72
+        },
+        {
+          "column": "COMMONAREA_MODE",
+          "missing_count": 33495,
+          "missing_pct": 68.72
+        },
+        {
+          "column": "COMMONAREA_MEDI",
+          "missing_count": 33495,
+          "missing_pct": 68.72
+        },
+        {
+          "column": "NONLIVINGAPARTMENTS_AVG",
+          "missing_count": 33347,
+          "missing_pct": 68.41
+        },
+        {
+          "column": "NONLIVINGAPARTMENTS_MODE",
+          "missing_count": 33347,
+          "missing_pct": 68.41
+        },
+        {
+          "column": "NONLIVINGAPARTMENTS_MEDI",
+          "missing_count": 33347,
+          "missing_pct": 68.41
+        },
+        {
+          "column": "FONDKAPREMONT_MODE",
+          "missing_count": 32797,
+          "missing_pct": 67.28
+        },
+        {
+          "column": "LIVINGAPARTMENTS_MODE",
+          "missing_count": 32780,
+          "missing_pct": 67.25
+        },
+        {
+          "column": "LIVINGAPARTMENTS_AVG",
+          "missing_count": 32780,
+          "missing_pct": 67.25
+        },
+        {
+          "column": "LIVINGAPARTMENTS_MEDI",
+          "missing_count": 32780,
+          "missing_pct": 67.25
+        }
+      ],
+      "has_sk_id_curr": true,
+      "unique_sk_id_curr": 48744,
+      "duplicate_sk_id_curr_rows": 0,
+      "optional": false
+    },
+    "bureau.csv": {
+      "filename": "bureau.csv",
+      "exists": true,
+      "size_bytes": 170016717,
+      "size_mb": 162.14,
+      "encoding": "utf-8",
+      "rows": 1716428,
+      "columns_count": 17,
+      "columns": [
+        "SK_ID_CURR",
+        "SK_ID_BUREAU",
+        "CREDIT_ACTIVE",
+        "CREDIT_CURRENCY",
+        "DAYS_CREDIT",
+        "CREDIT_DAY_OVERDUE",
+        "DAYS_CREDIT_ENDDATE",
+        "DAYS_ENDDATE_FACT",
+        "AMT_CREDIT_MAX_OVERDUE",
+        "CNT_CREDIT_PROLONG",
+        "AMT_CREDIT_SUM",
+        "AMT_CREDIT_SUM_DEBT",
+        "AMT_CREDIT_SUM_LIMIT",
+        "AMT_CREDIT_SUM_OVERDUE",
+        "CREDIT_TYPE",
+        "DAYS_CREDIT_UPDATE",
+        "AMT_ANNUITY"
+      ],
+      "total_missing_cells": 3939947,
+      "overall_missing_pct": 13.5026,
+      "columns_with_missing": 7,
+      "top_missing_columns": [
+        {
+          "column": "AMT_ANNUITY",
+          "missing_count": 1226791,
+          "missing_pct": 71.47
+        },
+        {
+          "column": "AMT_CREDIT_MAX_OVERDUE",
+          "missing_count": 1124488,
+          "missing_pct": 65.51
+        },
+        {
+          "column": "DAYS_ENDDATE_FACT",
+          "missing_count": 633653,
+          "missing_pct": 36.92
+        },
+        {
+          "column": "AMT_CREDIT_SUM_LIMIT",
+          "missing_count": 591780,
+          "missing_pct": 34.48
+        },
+        {
+          "column": "AMT_CREDIT_SUM_DEBT",
+          "missing_count": 257669,
+          "missing_pct": 15.01
+        },
+        {
+          "column": "DAYS_CREDIT_ENDDATE",
+          "missing_count": 105553,
+          "missing_pct": 6.15
+        },
+        {
+          "column": "AMT_CREDIT_SUM",
+          "missing_count": 13,
+          "missing_pct": 0.0
+        }
+      ],
+      "has_sk_id_curr": true,
+      "unique_sk_id_curr": 305811,
+      "duplicate_sk_id_curr_rows": 1410617,
+      "optional": false
+    },
+    "bureau_balance.csv": {
+      "filename": "bureau_balance.csv",
+      "exists": true,
+      "size_bytes": 375592889,
+      "size_mb": 358.19,
+      "encoding": "utf-8",
+      "rows": 27299925,
+      "columns_count": 3,
+      "columns": [
+        "SK_ID_BUREAU",
+        "MONTHS_BALANCE",
+        "STATUS"
+      ],
+      "total_missing_cells": 0,
+      "overall_missing_pct": 0.0,
+      "columns_with_missing": 0,
+      "top_missing_columns": [],
+      "has_sk_id_curr": false,
+      "optional": false
+    },
+    "previous_application.csv": {
+      "filename": "previous_application.csv",
+      "exists": true,
+      "size_bytes": 404973293,
+      "size_mb": 386.21,
+      "encoding": "utf-8",
+      "rows": 1670214,
+      "columns_count": 37,
+      "columns": [
+        "SK_ID_PREV",
+        "SK_ID_CURR",
+        "NAME_CONTRACT_TYPE",
+        "AMT_ANNUITY",
+        "AMT_APPLICATION",
+        "AMT_CREDIT",
+        "AMT_DOWN_PAYMENT",
+        "AMT_GOODS_PRICE",
+        "WEEKDAY_APPR_PROCESS_START",
+        "HOUR_APPR_PROCESS_START",
+        "FLAG_LAST_APPL_PER_CONTRACT",
+        "NFLAG_LAST_APPL_IN_DAY",
+        "RATE_DOWN_PAYMENT",
+        "RATE_INTEREST_PRIMARY",
+        "RATE_INTEREST_PRIVILEGED",
+        "NAME_CASH_LOAN_PURPOSE",
+        "NAME_CONTRACT_STATUS",
+        "DAYS_DECISION",
+        "NAME_PAYMENT_TYPE",
+        "CODE_REJECT_REASON",
+        "NAME_TYPE_SUITE",
+        "NAME_CLIENT_TYPE",
+        "NAME_GOODS_CATEGORY",
+        "NAME_PORTFOLIO",
+        "NAME_PRODUCT_TYPE",
+        "CHANNEL_TYPE",
+        "SELLERPLACE_AREA",
+        "NAME_SELLER_INDUSTRY",
+        "CNT_PAYMENT",
+        "NAME_YIELD_GROUP",
+        "PRODUCT_COMBINATION",
+        "DAYS_FIRST_DRAWING",
+        "DAYS_FIRST_DUE",
+        "DAYS_LAST_DUE_1ST_VERSION",
+        "DAYS_LAST_DUE",
+        "DAYS_TERMINATION",
+        "NFLAG_INSURED_ON_APPROVAL"
+      ],
+      "total_missing_cells": 11109336,
+      "overall_missing_pct": 17.9769,
+      "columns_with_missing": 16,
+      "top_missing_columns": [
+        {
+          "column": "RATE_INTEREST_PRIVILEGED",
+          "missing_count": 1664263,
+          "missing_pct": 99.64
+        },
+        {
+          "column": "RATE_INTEREST_PRIMARY",
+          "missing_count": 1664263,
+          "missing_pct": 99.64
+        },
+        {
+          "column": "AMT_DOWN_PAYMENT",
+          "missing_count": 895844,
+          "missing_pct": 53.64
+        },
+        {
+          "column": "RATE_DOWN_PAYMENT",
+          "missing_count": 895844,
+          "missing_pct": 53.64
+        },
+        {
+          "column": "NAME_TYPE_SUITE",
+          "missing_count": 820405,
+          "missing_pct": 49.12
+        },
+        {
+          "column": "DAYS_LAST_DUE",
+          "missing_count": 673065,
+          "missing_pct": 40.3
+        },
+        {
+          "column": "DAYS_FIRST_DRAWING",
+          "missing_count": 673065,
+          "missing_pct": 40.3
+        },
+        {
+          "column": "DAYS_FIRST_DUE",
+          "missing_count": 673065,
+          "missing_pct": 40.3
+        },
+        {
+          "column": "DAYS_TERMINATION",
+          "missing_count": 673065,
+          "missing_pct": 40.3
+        },
+        {
+          "column": "NFLAG_INSURED_ON_APPROVAL",
+          "missing_count": 673065,
+          "missing_pct": 40.3
+        }
+      ],
+      "has_sk_id_curr": true,
+      "unique_sk_id_curr": 338857,
+      "duplicate_sk_id_curr_rows": 1331357,
+      "optional": false
+    },
+    "installments_payments.csv": {
+      "filename": "installments_payments.csv",
+      "exists": true,
+      "size_bytes": 723118349,
+      "size_mb": 689.62,
+      "encoding": "utf-8",
+      "rows": 13605401,
+      "columns_count": 8,
+      "columns": [
+        "SK_ID_PREV",
+        "SK_ID_CURR",
+        "NUM_INSTALMENT_VERSION",
+        "NUM_INSTALMENT_NUMBER",
+        "DAYS_INSTALMENT",
+        "DAYS_ENTRY_PAYMENT",
+        "AMT_INSTALMENT",
+        "AMT_PAYMENT"
+      ],
+      "total_missing_cells": 5810,
+      "overall_missing_pct": 0.0053,
+      "columns_with_missing": 2,
+      "top_missing_columns": [
+        {
+          "column": "DAYS_ENTRY_PAYMENT",
+          "missing_count": 2905,
+          "missing_pct": 0.02
+        },
+        {
+          "column": "AMT_PAYMENT",
+          "missing_count": 2905,
+          "missing_pct": 0.02
+        }
+      ],
+      "has_sk_id_curr": true,
+      "unique_sk_id_curr": 339587,
+      "duplicate_sk_id_curr_rows": 13265814,
+      "optional": false
+    },
+    "POS_CASH_balance.csv": {
+      "filename": "POS_CASH_balance.csv",
+      "exists": true,
+      "size_bytes": 392703158,
+      "size_mb": 374.51,
+      "encoding": "utf-8",
+      "rows": 10001358,
+      "columns_count": 8,
+      "columns": [
+        "SK_ID_PREV",
+        "SK_ID_CURR",
+        "MONTHS_BALANCE",
+        "CNT_INSTALMENT",
+        "CNT_INSTALMENT_FUTURE",
+        "NAME_CONTRACT_STATUS",
+        "SK_DPD",
+        "SK_DPD_DEF"
+      ],
+      "total_missing_cells": 52158,
+      "overall_missing_pct": 0.0652,
+      "columns_with_missing": 2,
+      "top_missing_columns": [
+        {
+          "column": "CNT_INSTALMENT_FUTURE",
+          "missing_count": 26087,
+          "missing_pct": 0.26
+        },
+        {
+          "column": "CNT_INSTALMENT",
+          "missing_count": 26071,
+          "missing_pct": 0.26
+        }
+      ],
+      "has_sk_id_curr": true,
+      "unique_sk_id_curr": 337252,
+      "duplicate_sk_id_curr_rows": 9664106,
+      "optional": false
+    },
+    "credit_card_balance.csv": {
+      "filename": "credit_card_balance.csv",
+      "exists": true,
+      "size_bytes": 424582605,
+      "size_mb": 404.91,
+      "encoding": "utf-8",
+      "rows": 3840312,
+      "columns_count": 23,
+      "columns": [
+        "SK_ID_PREV",
+        "SK_ID_CURR",
+        "MONTHS_BALANCE",
+        "AMT_BALANCE",
+        "AMT_CREDIT_LIMIT_ACTUAL",
+        "AMT_DRAWINGS_ATM_CURRENT",
+        "AMT_DRAWINGS_CURRENT",
+        "AMT_DRAWINGS_OTHER_CURRENT",
+        "AMT_DRAWINGS_POS_CURRENT",
+        "AMT_INST_MIN_REGULARITY",
+        "AMT_PAYMENT_CURRENT",
+        "AMT_PAYMENT_TOTAL_CURRENT",
+        "AMT_RECEIVABLE_PRINCIPAL",
+        "AMT_RECIVABLE",
+        "AMT_TOTAL_RECEIVABLE",
+        "CNT_DRAWINGS_ATM_CURRENT",
+        "CNT_DRAWINGS_CURRENT",
+        "CNT_DRAWINGS_OTHER_CURRENT",
+        "CNT_DRAWINGS_POS_CURRENT",
+        "CNT_INSTALMENT_MATURE_CUM",
+        "NAME_CONTRACT_STATUS",
+        "SK_DPD",
+        "SK_DPD_DEF"
+      ],
+      "total_missing_cells": 5877356,
+      "overall_missing_pct": 6.6541,
+      "columns_with_missing": 9,
+      "top_missing_columns": [
+        {
+          "column": "AMT_PAYMENT_CURRENT",
+          "missing_count": 767988,
+          "missing_pct": 20.0
+        },
+        {
+          "column": "AMT_DRAWINGS_ATM_CURRENT",
+          "missing_count": 749816,
+          "missing_pct": 19.52
+        },
+        {
+          "column": "AMT_DRAWINGS_OTHER_CURRENT",
+          "missing_count": 749816,
+          "missing_pct": 19.52
+        },
+        {
+          "column": "AMT_DRAWINGS_POS_CURRENT",
+          "missing_count": 749816,
+          "missing_pct": 19.52
+        },
+        {
+          "column": "CNT_DRAWINGS_ATM_CURRENT",
+          "missing_count": 749816,
+          "missing_pct": 19.52
+        },
+        {
+          "column": "CNT_DRAWINGS_POS_CURRENT",
+          "missing_count": 749816,
+          "missing_pct": 19.52
+        },
+        {
+          "column": "CNT_DRAWINGS_OTHER_CURRENT",
+          "missing_count": 749816,
+          "missing_pct": 19.52
+        },
+        {
+          "column": "AMT_INST_MIN_REGULARITY",
+          "missing_count": 305236,
+          "missing_pct": 7.95
+        },
+        {
+          "column": "CNT_INSTALMENT_MATURE_CUM",
+          "missing_count": 305236,
+          "missing_pct": 7.95
+        }
+      ],
+      "has_sk_id_curr": true,
+      "unique_sk_id_curr": 103558,
+      "duplicate_sk_id_curr_rows": 3736754,
+      "optional": false
+    },
+    "HomeCredit_columns_description.csv": {
+      "filename": "HomeCredit_columns_description.csv",
+      "exists": true,
+      "size_bytes": 37383,
+      "size_mb": 0.04,
+      "encoding": "latin1",
+      "rows": 219,
+      "columns_count": 5,
+      "columns": [
+        "Unnamed: 0",
+        "Table",
+        "Row",
+        "Description",
+        "Special"
+      ],
+      "total_missing_cells": 133,
+      "overall_missing_pct": 12.1461,
+      "columns_with_missing": 1,
+      "top_missing_columns": [
+        {
+          "column": "Special",
+          "missing_count": 133,
+          "missing_pct": 60.73
+        }
+      ],
+      "has_sk_id_curr": false,
+      "optional": false
+    },
+    "sample_submission.csv": {
+      "filename": "sample_submission.csv",
+      "exists": true,
+      "size_bytes": 536202,
+      "size_mb": 0.51,
+      "encoding": "utf-8",
+      "rows": 48744,
+      "columns_count": 2,
+      "columns": [
+        "SK_ID_CURR",
+        "TARGET"
+      ],
+      "total_missing_cells": 0,
+      "overall_missing_pct": 0.0,
+      "columns_with_missing": 0,
+      "top_missing_columns": [],
+      "has_sk_id_curr": true,
+      "unique_sk_id_curr": 48744,
+      "duplicate_sk_id_curr_rows": 0,
+      "optional": true
+    }
+  }
+}
