@@ -41,3 +41,23 @@ OPTIONAL_DATASET_FILES = [
 VERIFICATION_REPORT_PATH = REPORTS_DIR / "dataset_verification.json"
 EDA_SUMMARY_PATH = REPORTS_DIR / "phase1_eda_summary.json"
 EDA_REPORT_PATH = REPORTS_DIR / "phase1_eda_report.md"
+
+# Phase 2 constants & output paths
+DEFAULT_CHUNKSIZE = 250_000
+DAYS_EMPLOYED_ANOMALY = 365243
+
+PREPROCESSING_REPORT_PATH = REPORTS_DIR / "preprocessing_report.json"
+FEATURE_DICTIONARY_PATH = REPORTS_DIR / "feature_dictionary.csv"
+FEATURE_ENGINEERING_REPORT_PATH = REPORTS_DIR / "feature_engineering_report.md"
+
+PROCESSED_FILES = {
+    "application_train": PROCESSED_DATA_DIR / "application_train_features.parquet",
+    "application_test": PROCESSED_DATA_DIR / "application_test_features.parquet",
+    "bureau": PROCESSED_DATA_DIR / "bureau_features.parquet",
+    "previous_application": PROCESSED_DATA_DIR / "previous_application_features.parquet",
+    "installments": PROCESSED_DATA_DIR / "installment_features.parquet",
+    "pos_cash": PROCESSED_DATA_DIR / "pos_cash_features.parquet",
+    "credit_card": PROCESSED_DATA_DIR / "credit_card_features.parquet",
+    "train_final": PROCESSED_DATA_DIR / "train_final.parquet",
+    "test_final": PROCESSED_DATA_DIR / "test_final.parquet",
+}
