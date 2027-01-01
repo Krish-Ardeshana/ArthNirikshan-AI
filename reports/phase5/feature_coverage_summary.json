@@ -1,0 +1,25 @@
+{
+  "generated_at_utc": "2026-12-31T23:04:27.285179+00:00",
+  "total_model_features": 220,
+  "applicant_form_features_count": 37,
+  "masked_historical_features_count": 183,
+  "coverage_ratio": 0.1682,
+  "full_feature_metrics": {
+    "pr_auc": 0.385968,
+    "roc_auc": 0.860623,
+    "brier_score": 0.160438,
+    "log_loss": 0.48768,
+    "mean_predicted_prob": 0.368208
+  },
+  "applicant_form_metrics": {
+    "pr_auc": 0.253748,
+    "roc_auc": 0.765122,
+    "brier_score": 0.163945,
+    "log_loss": 0.501321,
+    "mean_predicted_prob": 0.368428
+  },
+  "pr_auc_drop": 0.13222,
+  "roc_auc_drop": 0.095501,
+  "mean_abs_probability_shift": 0.085684,
+  "recommendation": "Applicant-form-only predictions incur measurable discrimination loss because 183 historical bureau/payment features are median-imputed. Predictions under Limited Feature Coverage must display a reliability warning, and a dedicated applicant-form-only model should be trained in a future phase if bureau integrations are unavailable."
+}

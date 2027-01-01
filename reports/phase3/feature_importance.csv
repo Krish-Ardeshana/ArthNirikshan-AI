@@ -1,0 +1,351 @@
+feature_name,importance,importance_type,model_name,rank
+POS_INSTALLMENTS_REMAINING_MEAN,587.0,tree_importance,lightgbm,1
+EXT_SOURCE_MEAN,548.0,tree_importance,lightgbm,2
+AMT_ANNUITY,489.0,tree_importance,lightgbm,3
+DAYS_BIRTH,470.0,tree_importance,lightgbm,4
+BUREAU_DAYS_CREDIT_MAX,468.0,tree_importance,lightgbm,5
+EXT_SOURCE_3,459.0,tree_importance,lightgbm,6
+DAYS_ID_PUBLISH,454.0,tree_importance,lightgbm,7
+INSTALLMENT_PAYMENT_RATIO,438.0,tree_importance,lightgbm,8
+AMT_GOODS_PRICE,431.0,tree_importance,lightgbm,9
+DAYS_REGISTRATION,412.0,tree_importance,lightgbm,10
+EXT_SOURCE_MIN,409.0,tree_importance,lightgbm,11
+ANNUITY_TO_INCOME,402.0,tree_importance,lightgbm,12
+EXT_SOURCE_1,401.0,tree_importance,lightgbm,13
+PREV_DAYS_DECISION_MEAN,400.0,tree_importance,lightgbm,14
+DAYS_LAST_PHONE_CHANGE,397.0,tree_importance,lightgbm,15
+PREV_CNT_PAYMENT_MEAN,383.0,tree_importance,lightgbm,16
+EXT_SOURCE_2,380.0,tree_importance,lightgbm,17
+INSTALLMENT_MAX_DELAY,377.0,tree_importance,lightgbm,18
+GOODS_PRICE_TO_CREDIT,376.0,tree_importance,lightgbm,19
+PREV_DOWN_PAYMENT_MEAN,375.0,tree_importance,lightgbm,20
+PREV_ANNUITY_MEAN,375.0,tree_importance,lightgbm,21
+INSTALLMENT_EARLY_COUNT,375.0,tree_importance,lightgbm,22
+INSTALLMENT_AVG_DELAY,365.0,tree_importance,lightgbm,23
+AGE_YEARS,337.0,tree_importance,lightgbm,24
+EXT_SOURCE_MAX,330.0,tree_importance,lightgbm,25
+BUREAU_DEBT_TO_CREDIT_RATIO,328.0,tree_importance,lightgbm,26
+CREDIT_TO_EMPLOYMENT,327.0,tree_importance,lightgbm,27
+INSTALLMENT_PAYMENT_TOTAL,324.0,tree_importance,lightgbm,28
+BUREAU_CREDIT_MIN,313.0,tree_importance,lightgbm,29
+CREDIT_TO_INCOME,311.0,tree_importance,lightgbm,30
+REGION_POPULATION_RELATIVE,311.0,tree_importance,lightgbm,31
+EMPLOYMENT_TO_AGE_RATIO,304.0,tree_importance,lightgbm,32
+CREDIT_PER_PERSON,301.0,tree_importance,lightgbm,33
+AMT_CREDIT,300.0,tree_importance,lightgbm,34
+BUREAU_DAYS_CREDIT_MIN,300.0,tree_importance,lightgbm,35
+EXT_SOURCE_STD,298.0,tree_importance,lightgbm,36
+ANNUITY_PER_PERSON,292.0,tree_importance,lightgbm,37
+BUREAU_DAYS_CREDIT_MEAN,290.0,tree_importance,lightgbm,38
+BUREAU_CREDIT_MAX,278.0,tree_importance,lightgbm,39
+BUREAU_CREDIT_MEAN,272.0,tree_importance,lightgbm,40
+POS_INSTALLMENTS_TOTAL_MEAN,265.0,tree_importance,lightgbm,41
+BUREAU_CREDIT_SUM,257.0,tree_importance,lightgbm,42
+BUREAU_MAX_OVERDUE_MAX,247.0,tree_importance,lightgbm,43
+CC_UTILIZATION_MAX,243.0,tree_importance,lightgbm,44
+PREV_CREDIT_MAX,234.0,tree_importance,lightgbm,45
+PREV_REFUSAL_RATE,231.0,tree_importance,lightgbm,46
+EMPLOYMENT_YEARS,227.0,tree_importance,lightgbm,47
+CC_TOTAL_RECORDS,208.0,tree_importance,lightgbm,48
+PREV_CREDIT_MIN,208.0,tree_importance,lightgbm,49
+BUREAU_DEBT_MEAN,204.0,tree_importance,lightgbm,50
+AMT_INCOME_TOTAL,203.0,tree_importance,lightgbm,51
+PREV_APPLICATION_AMOUNT_MEAN,200.0,tree_importance,lightgbm,52
+POS_ACTIVE_COUNT,190.0,tree_importance,lightgbm,53
+BUREAU_ACTIVE_RATIO,188.0,tree_importance,lightgbm,54
+CC_UTILIZATION_MEAN,180.0,tree_importance,lightgbm,55
+DAYS_EMPLOYED,178.0,tree_importance,lightgbm,56
+INSTALLMENT_INSTALMENT_TOTAL,173.0,tree_importance,lightgbm,57
+OWN_CAR_AGE,172.0,tree_importance,lightgbm,58
+PREV_CREDIT_MEAN,167.0,tree_importance,lightgbm,59
+INSTALLMENT_TOTAL_RECORDS,167.0,tree_importance,lightgbm,60
+INCOME_PER_PERSON,157.0,tree_importance,lightgbm,61
+BB_STATUS_0_RATIO_MEAN,153.0,tree_importance,lightgbm,62
+BUREAU_ACTIVE_COUNT,152.0,tree_importance,lightgbm,63
+BUREAU_DEBT_MAX,152.0,tree_importance,lightgbm,64
+PREV_APPROVAL_RATE,151.0,tree_importance,lightgbm,65
+HOUR_APPR_PROCESS_START,148.0,tree_importance,lightgbm,66
+POS_TOTAL_RECORDS,148.0,tree_importance,lightgbm,67
+BUREAU_DEBT_SUM,145.0,tree_importance,lightgbm,68
+BB_TOTAL_MONTHS_OBSERVED,136.0,tree_importance,lightgbm,69
+TOTALAREA_MODE,130.0,tree_importance,lightgbm,70
+BB_STATUS_X_RATIO_MEAN,126.0,tree_importance,lightgbm,71
+BUREAU_TYPE_CONSUMER_COUNT,117.0,tree_importance,lightgbm,72
+INSTALLMENT_LATE_COUNT,117.0,tree_importance,lightgbm,73
+YEARS_BEGINEXPLUATATION_MODE,116.0,tree_importance,lightgbm,74
+BB_STATUS_C_RATIO_MEAN,115.0,tree_importance,lightgbm,75
+BB_AVG_MONTHS_OBSERVED,114.0,tree_importance,lightgbm,76
+CC_CREDIT_LIMIT_MEAN,112.0,tree_importance,lightgbm,77
+CC_BALANCE_MAX,112.0,tree_importance,lightgbm,78
+REGION_RATING_CLIENT_W_CITY,106.0,tree_importance,lightgbm,79
+EXT_SOURCE_MISSING_COUNT,104.0,tree_importance,lightgbm,80
+INSTALLMENT_ON_TIME_COUNT,99.0,tree_importance,lightgbm,81
+LANDAREA_AVG,96.0,tree_importance,lightgbm,82
+PREV_TOTAL_APPLICATIONS,96.0,tree_importance,lightgbm,83
+APARTMENTS_MODE,95.0,tree_importance,lightgbm,84
+FLAG_OWN_CAR_N,94.0,tree_importance,lightgbm,85
+BUREAU_CLOSED_COUNT,92.0,tree_importance,lightgbm,86
+NONLIVINGAREA_AVG,89.0,tree_importance,lightgbm,87
+PREV_APPROVED_COUNT,87.0,tree_importance,lightgbm,88
+CODE_GENDER_F,86.0,tree_importance,lightgbm,89
+CC_DRAWINGS_TOTAL,86.0,tree_importance,lightgbm,90
+LIVINGAREA_MODE,85.0,tree_importance,lightgbm,91
+LANDAREA_MODE,82.0,tree_importance,lightgbm,92
+BUREAU_TOTAL_RECORDS,81.0,tree_importance,lightgbm,93
+APARTMENTS_AVG,80.0,tree_importance,lightgbm,94
+NAME_FAMILY_STATUS_Married,80.0,tree_importance,lightgbm,95
+FLAG_DOCUMENT_3,79.0,tree_importance,lightgbm,96
+BASEMENTAREA_MODE,79.0,tree_importance,lightgbm,97
+POS_COMPLETED_COUNT,79.0,tree_importance,lightgbm,98
+AMT_REQ_CREDIT_BUREAU_QRT,78.0,tree_importance,lightgbm,99
+NAME_EDUCATION_TYPE_Higher education,77.0,tree_importance,lightgbm,100
+CC_BALANCE_MEAN,75.0,tree_importance,lightgbm,101
+YEARS_BEGINEXPLUATATION_AVG,75.0,tree_importance,lightgbm,102
+POS_DPD_MEAN,75.0,tree_importance,lightgbm,103
+LIVINGAREA_AVG,72.0,tree_importance,lightgbm,104
+BB_MONTHS_MIN,72.0,tree_importance,lightgbm,105
+BB_DPD_RATIO_MEAN,72.0,tree_importance,lightgbm,106
+INSTALLMENT_UNDERPAYMENT_COUNT,69.0,tree_importance,lightgbm,107
+NONLIVINGAREA_MEDI,67.0,tree_importance,lightgbm,108
+CODE_GENDER_M,66.0,tree_importance,lightgbm,109
+YEARS_BUILD_MODE,64.0,tree_importance,lightgbm,110
+COMMONAREA_AVG,64.0,tree_importance,lightgbm,111
+LIVINGAPARTMENTS_AVG,63.0,tree_importance,lightgbm,112
+OBS_30_CNT_SOCIAL_CIRCLE,63.0,tree_importance,lightgbm,113
+POS_DPD_MAX,62.0,tree_importance,lightgbm,114
+CC_PAYMENT_TOTAL,60.0,tree_importance,lightgbm,115
+BASEMENTAREA_AVG,60.0,tree_importance,lightgbm,116
+NAME_EDUCATION_TYPE_Secondary / secondary special,59.0,tree_importance,lightgbm,117
+DEF_60_CNT_SOCIAL_CIRCLE,59.0,tree_importance,lightgbm,118
+DEF_30_CNT_SOCIAL_CIRCLE,59.0,tree_importance,lightgbm,119
+NONLIVINGAREA_MODE,58.0,tree_importance,lightgbm,120
+COMMONAREA_MODE,56.0,tree_importance,lightgbm,121
+AMT_REQ_CREDIT_BUREAU_YEAR,55.0,tree_importance,lightgbm,122
+NAME_CONTRACT_TYPE_Cash loans,55.0,tree_importance,lightgbm,123
+LANDAREA_MEDI,55.0,tree_importance,lightgbm,124
+FLAG_WORK_PHONE,54.0,tree_importance,lightgbm,125
+APARTMENTS_MEDI,54.0,tree_importance,lightgbm,126
+BUREAU_TYPE_MORTGAGE_COUNT,54.0,tree_importance,lightgbm,127
+POS_DPD_DEF_COUNT,53.0,tree_importance,lightgbm,128
+BUREAU_TYPE_CARD_COUNT,51.0,tree_importance,lightgbm,129
+REG_CITY_NOT_LIVE_CITY,51.0,tree_importance,lightgbm,130
+FLOORSMAX_AVG,49.0,tree_importance,lightgbm,131
+LIVINGAREA_MEDI,49.0,tree_importance,lightgbm,132
+OBS_60_CNT_SOCIAL_CIRCLE,49.0,tree_importance,lightgbm,133
+YEARS_BUILD_AVG,48.0,tree_importance,lightgbm,134
+YEARS_BEGINEXPLUATATION_MEDI,48.0,tree_importance,lightgbm,135
+COMMONAREA_MEDI,47.0,tree_importance,lightgbm,136
+BUREAU_OVERDUE_SUM,46.0,tree_importance,lightgbm,137
+ORGANIZATION_TYPE_Construction,45.0,tree_importance,lightgbm,138
+BASEMENTAREA_MEDI,45.0,tree_importance,lightgbm,139
+LIVINGAPARTMENTS_MODE,44.0,tree_importance,lightgbm,140
+AMT_REQ_CREDIT_BUREAU_MON,44.0,tree_importance,lightgbm,141
+CC_MIN_PAYMENT_MEAN,43.0,tree_importance,lightgbm,142
+BB_BUREAU_RECORDS_WITH_HISTORY,43.0,tree_importance,lightgbm,143
+NAME_INCOME_TYPE_Working,42.0,tree_importance,lightgbm,144
+OCCUPATION_TYPE_Core staff,42.0,tree_importance,lightgbm,145
+LIVINGAPARTMENTS_MEDI,41.0,tree_importance,lightgbm,146
+ORGANIZATION_TYPE_Self-employed,41.0,tree_importance,lightgbm,147
+ENTRANCES_AVG,40.0,tree_importance,lightgbm,148
+BB_DPD_RATIO_MAX,39.0,tree_importance,lightgbm,149
+CC_DPD_MEAN,38.0,tree_importance,lightgbm,150
+FLAG_DOCUMENT_18,38.0,tree_importance,lightgbm,151
+CNT_FAM_MEMBERS,34.0,tree_importance,lightgbm,152
+OCCUPATION_TYPE_Drivers,34.0,tree_importance,lightgbm,153
+CC_CREDIT_LIMIT_MAX,32.0,tree_importance,lightgbm,154
+PREV_REFUSED_COUNT,31.0,tree_importance,lightgbm,155
+ORGANIZATION_TYPE_School,31.0,tree_importance,lightgbm,156
+ORGANIZATION_TYPE_Transport: type 3,31.0,tree_importance,lightgbm,157
+ENTRANCES_MODE,30.0,tree_importance,lightgbm,158
+PREV_CANCELED_COUNT,30.0,tree_importance,lightgbm,159
+ORGANIZATION_TYPE_Military,30.0,tree_importance,lightgbm,160
+ORGANIZATION_TYPE_Business Entity Type 3,30.0,tree_importance,lightgbm,161
+YEARS_BUILD_MEDI,30.0,tree_importance,lightgbm,162
+FLOORSMAX_MEDI,30.0,tree_importance,lightgbm,163
+FLAG_DOCUMENT_16,29.0,tree_importance,lightgbm,164
+NAME_HOUSING_TYPE_House / apartment,29.0,tree_importance,lightgbm,165
+WEEKDAY_APPR_PROCESS_START_MONDAY,29.0,tree_importance,lightgbm,166
+NONLIVINGAPARTMENTS_AVG,28.0,tree_importance,lightgbm,167
+NONLIVINGAPARTMENTS_MODE,28.0,tree_importance,lightgbm,168
+ORGANIZATION_TYPE_Industry: type 9,26.0,tree_importance,lightgbm,169
+WEEKDAY_APPR_PROCESS_START_WEDNESDAY,25.0,tree_importance,lightgbm,170
+NAME_INCOME_TYPE_State servant,25.0,tree_importance,lightgbm,171
+ELEVATORS_AVG,25.0,tree_importance,lightgbm,172
+OCCUPATION_TYPE_Accountants,22.0,tree_importance,lightgbm,173
+BUREAU_UNIQUE_CREDIT_TYPES,22.0,tree_importance,lightgbm,174
+REGION_RATING_CLIENT,22.0,tree_importance,lightgbm,175
+FLAG_PHONE,22.0,tree_importance,lightgbm,176
+CNT_CHILDREN,22.0,tree_importance,lightgbm,177
+OCCUPATION_TYPE_High skill tech staff,21.0,tree_importance,lightgbm,178
+NAME_FAMILY_STATUS_Single / not married,21.0,tree_importance,lightgbm,179
+FLAG_DOCUMENT_13,21.0,tree_importance,lightgbm,180
+PREV_UNUSED_COUNT,20.0,tree_importance,lightgbm,181
+ORGANIZATION_TYPE_Realtor,20.0,tree_importance,lightgbm,182
+NAME_HOUSING_TYPE_Office apartment,20.0,tree_importance,lightgbm,183
+OCCUPATION_TYPE_Laborers,20.0,tree_importance,lightgbm,184
+WALLSMATERIAL_MODE_Panel,20.0,tree_importance,lightgbm,185
+WEEKDAY_APPR_PROCESS_START_SATURDAY,20.0,tree_importance,lightgbm,186
+OCCUPATION_TYPE_Low-skill Laborers,19.0,tree_importance,lightgbm,187
+FLOORSMIN_AVG,19.0,tree_importance,lightgbm,188
+ORGANIZATION_TYPE_Police,19.0,tree_importance,lightgbm,189
+ORGANIZATION_TYPE_Other,18.0,tree_importance,lightgbm,190
+ORGANIZATION_TYPE_Trade: type 2,18.0,tree_importance,lightgbm,191
+ENTRANCES_MEDI,18.0,tree_importance,lightgbm,192
+FLAG_DOCUMENT_8,17.0,tree_importance,lightgbm,193
+FLOORSMIN_MODE,17.0,tree_importance,lightgbm,194
+ORGANIZATION_TYPE_Kindergarten,16.0,tree_importance,lightgbm,195
+NAME_TYPE_SUITE_Unaccompanied,16.0,tree_importance,lightgbm,196
+FLOORSMAX_MODE,16.0,tree_importance,lightgbm,197
+ORGANIZATION_TYPE_Security Ministries,16.0,tree_importance,lightgbm,198
+OCCUPATION_TYPE_MISSING,15.0,tree_importance,lightgbm,199
+ORGANIZATION_TYPE_Bank,15.0,tree_importance,lightgbm,200
+OCCUPATION_TYPE_Sales staff,15.0,tree_importance,lightgbm,201
+NAME_EDUCATION_TYPE_Incomplete higher,14.0,tree_importance,lightgbm,202
+"WALLSMATERIAL_MODE_Stone, brick",14.0,tree_importance,lightgbm,203
+NAME_EDUCATION_TYPE_Academic degree,14.0,tree_importance,lightgbm,204
+CC_DPD_MAX,14.0,tree_importance,lightgbm,205
+WEEKDAY_APPR_PROCESS_START_TUESDAY,13.0,tree_importance,lightgbm,206
+BB_DPD_MONTHS_SUM,13.0,tree_importance,lightgbm,207
+ELEVATORS_MODE,13.0,tree_importance,lightgbm,208
+BB_MONTHS_MAX,13.0,tree_importance,lightgbm,209
+AMT_REQ_CREDIT_BUREAU_WEEK,13.0,tree_importance,lightgbm,210
+WEEKDAY_APPR_PROCESS_START_SUNDAY,12.0,tree_importance,lightgbm,211
+NAME_HOUSING_TYPE_Rented apartment,12.0,tree_importance,lightgbm,212
+CC_DPD_DEF_COUNT,12.0,tree_importance,lightgbm,213
+ELEVATORS_MEDI,12.0,tree_importance,lightgbm,214
+REG_CITY_NOT_WORK_CITY,11.0,tree_importance,lightgbm,215
+BUREAU_PROLONGATION_SUM,10.0,tree_importance,lightgbm,216
+NAME_EDUCATION_TYPE_Lower secondary,10.0,tree_importance,lightgbm,217
+NONLIVINGAPARTMENTS_MEDI,10.0,tree_importance,lightgbm,218
+NAME_TYPE_SUITE_Family,10.0,tree_importance,lightgbm,219
+FLAG_DOCUMENT_11,10.0,tree_importance,lightgbm,220
+ORGANIZATION_TYPE_Legal Services,9.0,tree_importance,lightgbm,221
+FLAG_DOCUMENT_6,9.0,tree_importance,lightgbm,222
+FLOORSMIN_MEDI,9.0,tree_importance,lightgbm,223
+BUREAU_SOLD_COUNT,8.0,tree_importance,lightgbm,224
+OCCUPATION_TYPE_Managers,8.0,tree_importance,lightgbm,225
+WEEKDAY_APPR_PROCESS_START_FRIDAY,8.0,tree_importance,lightgbm,226
+NAME_HOUSING_TYPE_Municipal apartment,8.0,tree_importance,lightgbm,227
+FLAG_EMAIL,8.0,tree_importance,lightgbm,228
+FONDKAPREMONT_MODE_reg oper spec account,8.0,tree_importance,lightgbm,229
+FLAG_DOCUMENT_15,8.0,tree_importance,lightgbm,230
+FLAG_OWN_CAR_Y,7.0,tree_importance,lightgbm,231
+NAME_FAMILY_STATUS_Civil marriage,7.0,tree_importance,lightgbm,232
+FLAG_OWN_REALTY_N,7.0,tree_importance,lightgbm,233
+NAME_INCOME_TYPE_Commercial associate,7.0,tree_importance,lightgbm,234
+LIVE_CITY_NOT_WORK_CITY,7.0,tree_importance,lightgbm,235
+ORGANIZATION_TYPE_Hotel,7.0,tree_importance,lightgbm,236
+ORGANIZATION_TYPE_Business Entity Type 2,7.0,tree_importance,lightgbm,237
+OCCUPATION_TYPE_Medicine staff,7.0,tree_importance,lightgbm,238
+REG_REGION_NOT_WORK_REGION,6.0,tree_importance,lightgbm,239
+AMT_REQ_CREDIT_BUREAU_DAY,6.0,tree_importance,lightgbm,240
+WEEKDAY_APPR_PROCESS_START_THURSDAY,6.0,tree_importance,lightgbm,241
+ORGANIZATION_TYPE_Transport: type 4,5.0,tree_importance,lightgbm,242
+FONDKAPREMONT_MODE_reg oper account,5.0,tree_importance,lightgbm,243
+WALLSMATERIAL_MODE_Block,5.0,tree_importance,lightgbm,244
+FONDKAPREMONT_MODE_not specified,5.0,tree_importance,lightgbm,245
+ORGANIZATION_TYPE_Medicine,5.0,tree_importance,lightgbm,246
+LIVE_REGION_NOT_WORK_REGION,4.0,tree_importance,lightgbm,247
+BUREAU_CREDIT_DAY_OVERDUE_MAX,4.0,tree_importance,lightgbm,248
+HOUSETYPE_MODE_block of flats,4.0,tree_importance,lightgbm,249
+ORGANIZATION_TYPE_Government,4.0,tree_importance,lightgbm,250
+NAME_FAMILY_STATUS_Widow,4.0,tree_importance,lightgbm,251
+NAME_CONTRACT_TYPE_Revolving loans,4.0,tree_importance,lightgbm,252
+"NAME_TYPE_SUITE_Spouse, partner",4.0,tree_importance,lightgbm,253
+REG_REGION_NOT_LIVE_REGION,3.0,tree_importance,lightgbm,254
+HOUSETYPE_MODE_specific housing,3.0,tree_importance,lightgbm,255
+WALLSMATERIAL_MODE_MISSING,3.0,tree_importance,lightgbm,256
+BUREAU_CREDIT_DAY_OVERDUE_MEAN,3.0,tree_importance,lightgbm,257
+ORGANIZATION_TYPE_Telecom,3.0,tree_importance,lightgbm,258
+BUREAU_OVERDUE_MAX,3.0,tree_importance,lightgbm,259
+ORGANIZATION_TYPE_Trade: type 6,3.0,tree_importance,lightgbm,260
+ORGANIZATION_TYPE_Trade: type 7,3.0,tree_importance,lightgbm,261
+NAME_FAMILY_STATUS_Separated,3.0,tree_importance,lightgbm,262
+NAME_TYPE_SUITE_Children,3.0,tree_importance,lightgbm,263
+NAME_TYPE_SUITE_MISSING,3.0,tree_importance,lightgbm,264
+NAME_HOUSING_TYPE_With parents,3.0,tree_importance,lightgbm,265
+NAME_INCOME_TYPE_Pensioner,3.0,tree_importance,lightgbm,266
+WALLSMATERIAL_MODE_Wooden,3.0,tree_importance,lightgbm,267
+FLAG_DOCUMENT_5,2.0,tree_importance,lightgbm,268
+ORGANIZATION_TYPE_Industry: type 12,2.0,tree_importance,lightgbm,269
+FLAG_OWN_REALTY_Y,2.0,tree_importance,lightgbm,270
+ORGANIZATION_TYPE_Advertising,2.0,tree_importance,lightgbm,271
+FONDKAPREMONT_MODE_org spec account,2.0,tree_importance,lightgbm,272
+ORGANIZATION_TYPE_Housing,2.0,tree_importance,lightgbm,273
+FONDKAPREMONT_MODE_MISSING,2.0,tree_importance,lightgbm,274
+ORGANIZATION_TYPE_Postal,1.0,tree_importance,lightgbm,275
+ORGANIZATION_TYPE_Transport: type 1,1.0,tree_importance,lightgbm,276
+ORGANIZATION_TYPE_Industry: type 3,1.0,tree_importance,lightgbm,277
+OCCUPATION_TYPE_Security staff,1.0,tree_importance,lightgbm,278
+OCCUPATION_TYPE_Private service staff,1.0,tree_importance,lightgbm,279
+EMERGENCYSTATE_MODE_Yes,1.0,tree_importance,lightgbm,280
+EMERGENCYSTATE_MODE_No,1.0,tree_importance,lightgbm,281
+ORGANIZATION_TYPE_Business Entity Type 1,1.0,tree_importance,lightgbm,282
+NAME_TYPE_SUITE_Other_B,1.0,tree_importance,lightgbm,283
+NAME_TYPE_SUITE_Other_A,1.0,tree_importance,lightgbm,284
+ORGANIZATION_TYPE_Trade: type 3,1.0,tree_importance,lightgbm,285
+ORGANIZATION_TYPE_Services,1.0,tree_importance,lightgbm,286
+OCCUPATION_TYPE_Secretaries,1.0,tree_importance,lightgbm,287
+OCCUPATION_TYPE_Cleaning staff,1.0,tree_importance,lightgbm,288
+OCCUPATION_TYPE_Cooking staff,1.0,tree_importance,lightgbm,289
+ORGANIZATION_TYPE_Industry: type 11,1.0,tree_importance,lightgbm,290
+FLAG_DOCUMENT_14,1.0,tree_importance,lightgbm,291
+ORGANIZATION_TYPE_Security,0.0,tree_importance,lightgbm,292
+ORGANIZATION_TYPE_Restaurant,0.0,tree_importance,lightgbm,293
+ORGANIZATION_TYPE_Trade: type 1,0.0,tree_importance,lightgbm,294
+ORGANIZATION_TYPE_Trade: type 5,0.0,tree_importance,lightgbm,295
+ORGANIZATION_TYPE_Trade: type 4,0.0,tree_importance,lightgbm,296
+FLAG_CONT_MOBILE,0.0,tree_importance,lightgbm,297
+FLAG_EMP_PHONE,0.0,tree_importance,lightgbm,298
+FLAG_MOBIL,0.0,tree_importance,lightgbm,299
+ORGANIZATION_TYPE_Transport: type 2,0.0,tree_importance,lightgbm,300
+ORGANIZATION_TYPE_University,0.0,tree_importance,lightgbm,301
+ORGANIZATION_TYPE_XNA,0.0,tree_importance,lightgbm,302
+BUREAU_BAD_DEBT_COUNT,0.0,tree_importance,lightgbm,303
+FLAG_DOCUMENT_2,0.0,tree_importance,lightgbm,304
+ORGANIZATION_TYPE_Religion,0.0,tree_importance,lightgbm,305
+FLAG_DOCUMENT_19,0.0,tree_importance,lightgbm,306
+NAME_INCOME_TYPE_Student,0.0,tree_importance,lightgbm,307
+NAME_INCOME_TYPE_Maternity leave,0.0,tree_importance,lightgbm,308
+NAME_FAMILY_STATUS_Unknown,0.0,tree_importance,lightgbm,309
+NAME_HOUSING_TYPE_Co-op apartment,0.0,tree_importance,lightgbm,310
+EMPLOYMENT_DAYS_ANOMALY,0.0,tree_importance,lightgbm,311
+FLAG_DOCUMENT_20,0.0,tree_importance,lightgbm,312
+FLAG_DOCUMENT_21,0.0,tree_importance,lightgbm,313
+AMT_REQ_CREDIT_BUREAU_HOUR,0.0,tree_importance,lightgbm,314
+FLAG_DOCUMENT_17,0.0,tree_importance,lightgbm,315
+CODE_GENDER_XNA,0.0,tree_importance,lightgbm,316
+NAME_TYPE_SUITE_Group of people,0.0,tree_importance,lightgbm,317
+NAME_INCOME_TYPE_Businessman,0.0,tree_importance,lightgbm,318
+OCCUPATION_TYPE_Realty agents,0.0,tree_importance,lightgbm,319
+OCCUPATION_TYPE_IT staff,0.0,tree_importance,lightgbm,320
+OCCUPATION_TYPE_HR staff,0.0,tree_importance,lightgbm,321
+NAME_INCOME_TYPE_Unemployed,0.0,tree_importance,lightgbm,322
+FLAG_DOCUMENT_7,0.0,tree_importance,lightgbm,323
+FLAG_DOCUMENT_4,0.0,tree_importance,lightgbm,324
+HOUSETYPE_MODE_MISSING,0.0,tree_importance,lightgbm,325
+ORGANIZATION_TYPE_Emergency,0.0,tree_importance,lightgbm,326
+ORGANIZATION_TYPE_Cleaning,0.0,tree_importance,lightgbm,327
+OCCUPATION_TYPE_Waiters/barmen staff,0.0,tree_importance,lightgbm,328
+ORGANIZATION_TYPE_Agriculture,0.0,tree_importance,lightgbm,329
+ORGANIZATION_TYPE_Industry: type 1,0.0,tree_importance,lightgbm,330
+ORGANIZATION_TYPE_Industry: type 10,0.0,tree_importance,lightgbm,331
+ORGANIZATION_TYPE_Culture,0.0,tree_importance,lightgbm,332
+ORGANIZATION_TYPE_Electricity,0.0,tree_importance,lightgbm,333
+FLAG_DOCUMENT_10,0.0,tree_importance,lightgbm,334
+ORGANIZATION_TYPE_Insurance,0.0,tree_importance,lightgbm,335
+ORGANIZATION_TYPE_Industry: type 8,0.0,tree_importance,lightgbm,336
+ORGANIZATION_TYPE_Industry: type 7,0.0,tree_importance,lightgbm,337
+ORGANIZATION_TYPE_Industry: type 6,0.0,tree_importance,lightgbm,338
+ORGANIZATION_TYPE_Industry: type 4,0.0,tree_importance,lightgbm,339
+ORGANIZATION_TYPE_Industry: type 5,0.0,tree_importance,lightgbm,340
+ORGANIZATION_TYPE_Industry: type 13,0.0,tree_importance,lightgbm,341
+ORGANIZATION_TYPE_Industry: type 2,0.0,tree_importance,lightgbm,342
+FLAG_DOCUMENT_9,0.0,tree_importance,lightgbm,343
+FLAG_DOCUMENT_12,0.0,tree_importance,lightgbm,344
+ORGANIZATION_TYPE_Mobile,0.0,tree_importance,lightgbm,345
+HOUSETYPE_MODE_terraced house,0.0,tree_importance,lightgbm,346
+WALLSMATERIAL_MODE_Mixed,0.0,tree_importance,lightgbm,347
+WALLSMATERIAL_MODE_Others,0.0,tree_importance,lightgbm,348
+WALLSMATERIAL_MODE_Monolithic,0.0,tree_importance,lightgbm,349
+EMERGENCYSTATE_MODE_MISSING,0.0,tree_importance,lightgbm,350

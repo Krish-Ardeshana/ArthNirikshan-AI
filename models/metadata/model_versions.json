@@ -1,0 +1,41 @@
+[
+  {
+    "model_version": "v1.0.0",
+    "saved_at_utc": "2026-12-31T22:31:46.913776+00:00",
+    "model_name": "lightgbm",
+    "validation_metrics": {
+      "threshold": 0.5,
+      "roc_auc": 0.786531,
+      "pr_auc": 0.285915,
+      "precision": 0.196004,
+      "recall": 0.671702,
+      "f1_score": 0.303458,
+      "balanced_accuracy": 0.71487,
+      "specificity": 0.758039,
+      "log_loss": 0.501643,
+      "brier_score": 0.166463,
+      "tn": 42858,
+      "fp": 13680,
+      "fn": 1630,
+      "tp": 3335,
+      "model_name": "lightgbm",
+      "imbalance_strategy": "scale_pos_weight=11.39",
+      "train_duration_sec": 16.81,
+      "predict_duration_sec": 0.447
+    },
+    "calibration_recommended": "isotonic",
+    "dataset_metadata": {
+      "train_rows": 307511,
+      "test_rows": 48744,
+      "num_features": 220,
+      "num_numeric_features": 204,
+      "num_categorical_features": 16,
+      "train_columns_with_missing": 163,
+      "test_columns_with_missing": 157,
+      "infinite_values_train": 0,
+      "infinite_values_test": 0,
+      "X_train_memory_mb": 281.23,
+      "X_test_memory_mb": 44.56
+    }
+  }
+]

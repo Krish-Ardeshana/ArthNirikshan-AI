@@ -175,3 +175,95 @@ Phase 2 implements a modular, leakage-free, memory-efficient preprocessing pipel
 - Missing values are intentionally preserved (not globally imputed) so Phase 3 cross-validation folds can fit imputers and encoders without data leakage.
 - Constant/high-missingness columns (>50% missing) are documented rather than deleted in Phase 2.
 
+
+---
+
+## Phase 3: Machine Learning Model Development & Evaluation
+
+### Architecture & Methodology
+
+Phase 3 implements a modular, leakage-safe ML training, tuning, calibration, and explainability pipeline in `src/modeling/`:
+
+- **Data Loading & Stratified Splitting (`data_loader.py`, `data_splitter.py`):** Loads `train_final.parquet` and `test_final.parquet`, removes `SK_ID_CURR` and `TARGET` from features, and creates an 80/20 stratified train/validation split (`random_state=42`).
+- **Leakage-Safe Preprocessing (`preprocessing_pipeline.py`):** Uses scikit-learn `ColumnTransformer` + `Pipeline` (median imputation + optional `StandardScaler` for Logistic Regression; constant `'MISSING'` + `OneHotEncoder(handle_unknown='ignore')` for categoricals), fitted strictly on training folds.
+- **Candidate Models & Class Imbalance (`model_factory.py`, `train_models.py`):**
+  - `logistic_regression` (`class_weight='balanced'` vs unweighted baseline)
+  - `random_forest` (`class_weight='balanced_subsample'`)
+  - `xgboost` (`eval_metric='aucpr'`, training-split `scale_pos_weight`)
+  - `lightgbm` (`objective='binary'`, training-split `scale_pos_weight`)
+- **Hyperparameter Tuning (`hyperparameter_tuning.py`):** Resumable Optuna 3-fold `StratifiedKFold` optimizing **PR-AUC (Average Precision)** on the 80% training split only.
+- **Evaluation, Thresholds & Calibration (`evaluate_models.py`, `threshold_optimizer.py`, `calibration.py`, `model_comparison.py`):** Evaluates 10 metrics at threshold `0.50`, optimizes thresholds (`0.05..0.95`) including a cost-sensitive objective, compares Original vs Sigmoid vs Isotonic calibration (fitted via 3-fold CV on training data only), and dynamically selects the best model by **PR-AUC**.
+- **Explainability & Registry (`feature_importance.py`, `shap_explainer.py`, `model_registry.py`):** Extracts feature rankings, computes SHAP explanations on a representative validation sample (`n=1,000`), serializes versioned artifacts under `models/`, and generates `reports/phase3/test_predictions.csv`.
+
+### Commands to Run (Phase 3)
+
+```powershell
+# Run full Phase 3 pipeline (baseline -> tune -> evaluate -> final)
+.venv\Scripts\python.exe src/run_training.py
+
+# Or run individual stages
+.venv\Scripts\python.exe src/run_training.py --mode baseline
+.venv\Scripts\python.exe src/run_training.py --mode tune
+.venv\Scripts\python.exe src/run_training.py --mode evaluate
+.venv\Scripts\python.exe src/run_training.py --mode final
+```
+
+### Phase 3 Artifacts & Known Limitations
+
+- **Models:** `models/candidates/`, `models/best_model/best_model.joblib`, `models/preprocessors/fitted_preprocessor.joblib`, `models/metadata/`
+- **Reports & Figures:** `reports/phase3/` and `reports/figures/phase3/`
+- **Known Limitations:** SHAP values and feature importance reflect associative predictive contributions, not causal relationships. Probability thresholds should be calibrated to business FN/FP cost ratios before production deployment.
+
+---
+
+## Phase 4: Model Deployment & Full-Stack Integration
+
+### Architecture
+
+- **Frontend (`apps/frontend`):** React 19 + Vite + React Router + Vanilla CSS (`Outfit` & `Plus Jakarta Sans`, warm ivory & deep green fintech theme).
+- **Backend (`apps/backend`):** Node.js + Express.js + Mongoose (MongoDB Atlas), JWT + bcrypt authentication, rate limiting, audit logging, and private ML service client.
+- **ML Inference Service (`apps/ml-service`):** Python 3.11 + FastAPI + Uvicorn serving the Phase 3 `lightgbm` (`v1.0.0`) pipeline and SHAP explainer with `X-ML-Service-Key` authentication.
+- **Deployment Configs (`deploy/`):** PM2 (`deploy/pm2/ecosystem.config.cjs`), systemd (`deploy/systemd/arthnirikshan-ml.service`), Nginx (`deploy/nginx/arthnirikshan.conf`), Vercel (`apps/frontend/vercel.json`).
+
+### Local Run Commands
+
+```powershell
+# 1. Start FastAPI ML Service
+Set-Location apps/ml-service
+..\..\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+
+# 2. Start Node.js Backend
+Set-Location apps/backend
+npm run dev
+
+# 3. Start React Frontend
+Set-Location apps/frontend
+npm run dev
+```
+
+### Phase 4 Test Commands
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest apps/ml-service/tests/ -v
+Set-Location apps/backend; npm test
+Set-Location apps/frontend; npm test; npm run build
+```
+
+---
+
+## Phase 5: Advanced Analytics, Responsible AI & Production Hardening
+
+- **Advanced Analytics (`/analytics`):** User-scoped risk distribution, daily/weekly/monthly assessment trends, SHAP feature insights, and formula-safe CSV export.
+- **Responsible AI (`src/modeling/fairness_audit.py`, `/responsible-ai`):** Group-level fairness evaluation across age, gender, income, income type, and family status (`reports/phase5/fairness_audit_report.md`).
+- **Feature Coverage & Reliability (`src/modeling/feature_coverage_audit.py`):** Evaluates full-feature vs applicant-form-only performance and surfaces coverage categories & reliability warnings on predictions.
+- **Model Monitoring & Drift (`apps/ml-service/app/monitoring/`, `/model-monitoring`):** Tracks latency (avg/p50/p95), error rates, coverage, and PSI/KS/Chi-square drift against `reports/phase5/drift_baseline.json`.
+- **Governance Docs:** `docs/DATA_GOVERNANCE.md`, `docs/RESPONSIBLE_AI_POLICY.md`, `docs/MODEL_MONITORING.md`, `docs/PHASE5_ARCHITECTURE.md`, `docs/PHASE5_OPERATIONS_GUIDE.md`.
+
+---
+
+## Phase 6: Production Deployment & Cloud Infrastructure
+
+- **Model Readiness Gate (`src/modeling/train_applicant_form_model.py`):** Evaluates a dedicated 37-feature applicant-form model against the 220-feature Phase 3 model (`reports/phase6/model_readiness_report.md`).
+- **Deployment Configs (`deploy/`):** PM2 (`deploy/pm2/ecosystem.config.cjs`), systemd (`deploy/systemd/arthnirikshan-ml.service`), Nginx (`deploy/nginx/arthnirikshan.conf`), Vercel (`apps/frontend/vercel.json`), VPS/backup/health scripts (`deploy/scripts/`).
+- **CI/CD (`.github/workflows/ci-cd.yml`):** Automated Python, Node.js Backend, and React Frontend tests + build before protected VPS deployment.
+- **Phase 6 Docs (`docs/`):** `PHASE6_DEPLOYMENT_GUIDE.md`, `VPS_SETUP_GUIDE.md`, `PRODUCTION_ENVIRONMENT.md`, `CI_CD_GUIDE.md`, `BACKUP_RECOVERY_GUIDE.md`, `PRODUCTION_MONITORING.md`.

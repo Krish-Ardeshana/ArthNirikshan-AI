@@ -1,0 +1,23 @@
+{
+  "random_state": 42,
+  "validation_split_ratio": 0.2,
+  "optuna_trials_config": {
+    "logistic_regression": 10,
+    "random_forest": 15,
+    "xgboost": 15,
+    "lightgbm": 15
+  },
+  "selected_model": "lightgbm",
+  "best_hyperparameters": {
+    "num_leaves": 44,
+    "learning_rate": 0.027853175869153007,
+    "n_estimators": 650,
+    "max_depth": 8,
+    "subsample": 0.9318496824692567,
+    "colsample_bytree": 0.913189572649677,
+    "reg_alpha": 0.41087915453240803,
+    "reg_lambda": 6.978281265126034,
+    "scale_pos_weight": 11.387150050352467
+  },
+  "imbalance_strategy": "scale_pos_weight=11.39"
+}

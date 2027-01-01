@@ -1,0 +1,170 @@
+{
+  "best_model_name": "lightgbm",
+  "primary_metric": "pr_auc",
+  "best_pr_auc": 0.285915,
+  "best_roc_auc": 0.786531,
+  "pr_auc_gap_over_runner_up": 0.00413,
+  "selection_rationale": "Selected 'lightgbm' based on highest validation PR-AUC (0.2859) and ROC-AUC (0.7865). Runner-up 'xgboost' achieved PR-AUC=0.2818 (gap=0.0041).",
+  "winner_metrics": {
+    "threshold": 0.5,
+    "roc_auc": 0.786531,
+    "pr_auc": 0.285915,
+    "precision": 0.196004,
+    "recall": 0.671702,
+    "f1_score": 0.303458,
+    "balanced_accuracy": 0.71487,
+    "specificity": 0.758039,
+    "log_loss": 0.501643,
+    "brier_score": 0.166463,
+    "tn": 42858,
+    "fp": 13680,
+    "fn": 1630,
+    "tp": 3335,
+    "model_name": "lightgbm",
+    "imbalance_strategy": "scale_pos_weight=11.39",
+    "train_duration_sec": 16.81,
+    "predict_duration_sec": 0.447
+  },
+  "threshold_summary": {
+    "cost_assumptions": {
+      "cost_fn": 10.0,
+      "cost_fp": 1.0
+    },
+    "default_0_50": {
+      "threshold": 0.5,
+      "precision": 0.196004,
+      "recall": 0.671702,
+      "f1_score": 0.303458,
+      "specificity": 0.758039,
+      "fpr": 0.241961,
+      "fnr": 0.328298,
+      "tn": 42858.0,
+      "fp": 13680.0,
+      "fn": 1630.0,
+      "tp": 3335.0,
+      "expected_cost": 29980.0
+    },
+    "best_f1": {
+      "threshold": 0.65,
+      "precision": 0.267665,
+      "recall": 0.460826,
+      "f1_score": 0.338637,
+      "specificity": 0.889278,
+      "fpr": 0.110722,
+      "fnr": 0.539174,
+      "tn": 50278.0,
+      "fp": 6260.0,
+      "fn": 2677.0,
+      "tp": 2288.0,
+      "expected_cost": 33030.0
+    },
+    "high_recall": {
+      "threshold": 0.45,
+      "precision": 0.177099,
+      "recall": 0.727694,
+      "f1_score": 0.28487,
+      "specificity": 0.703067,
+      "fpr": 0.296933,
+      "fnr": 0.272306,
+      "tn": 39750.0,
+      "fp": 16788.0,
+      "fn": 1352.0,
+      "tp": 3613.0,
+      "expected_cost": 30308.0
+    },
+    "cost_sensitive": {
+      "threshold": 0.5,
+      "precision": 0.196004,
+      "recall": 0.671702,
+      "f1_score": 0.303458,
+      "specificity": 0.758039,
+      "fpr": 0.241961,
+      "fnr": 0.328298,
+      "tn": 42858.0,
+      "fp": 13680.0,
+      "fn": 1630.0,
+      "tp": 3335.0,
+      "expected_cost": 29980.0
+    }
+  },
+  "calibration_summary": {
+    "model_name": "lightgbm",
+    "original": {
+      "brier_score": 0.166463,
+      "log_loss": 0.501643
+    },
+    "sigmoid": {
+      "brier_score": 0.065833,
+      "log_loss": 0.236903
+    },
+    "isotonic": {
+      "brier_score": 0.065744,
+      "log_loss": 0.236785
+    },
+    "recommended_calibration": "isotonic"
+  },
+  "tuning_summary": {
+    "logistic_regression": {
+      "model_name": "logistic_regression",
+      "n_trials_requested": 10,
+      "n_trials_completed": 7,
+      "cv_folds": 3,
+      "best_cv_pr_auc": 0.252826,
+      "best_params": {
+        "C": 0.02621087878265441,
+        "class_weight": null
+      },
+      "tuning_duration_sec": 203.78
+    },
+    "random_forest": {
+      "model_name": "random_forest",
+      "n_trials_requested": 15,
+      "n_trials_completed": 11,
+      "cv_folds": 3,
+      "best_cv_pr_auc": 0.231425,
+      "best_params": {
+        "n_estimators": 100,
+        "max_depth": 9,
+        "min_samples_split": 6,
+        "min_samples_leaf": 12,
+        "max_samples": 0.6896896099223677
+      },
+      "tuning_duration_sec": 216.65
+    },
+    "xgboost": {
+      "model_name": "xgboost",
+      "n_trials_requested": 15,
+      "n_trials_completed": 13,
+      "cv_folds": 3,
+      "best_cv_pr_auc": 0.270058,
+      "best_params": {
+        "learning_rate": 0.07419294595602582,
+        "max_depth": 4,
+        "n_estimators": 600,
+        "subsample": 0.7313397817069319,
+        "colsample_bytree": 0.6264923653500224,
+        "reg_alpha": 1.4686110678591977,
+        "reg_lambda": 6.590169287219368
+      },
+      "tuning_duration_sec": 670.95
+    },
+    "lightgbm": {
+      "model_name": "lightgbm",
+      "n_trials_requested": 15,
+      "n_trials_completed": 11,
+      "cv_folds": 3,
+      "best_cv_pr_auc": 0.270917,
+      "best_params": {
+        "num_leaves": 44,
+        "learning_rate": 0.027853175869153007,
+        "n_estimators": 650,
+        "max_depth": 8,
+        "subsample": 0.9318496824692567,
+        "colsample_bytree": 0.913189572649677,
+        "reg_alpha": 0.41087915453240803,
+        "reg_lambda": 6.978281265126034
+      },
+      "tuning_duration_sec": 268.74
+    }
+  }
+}

@@ -61,3 +61,27 @@ PROCESSED_FILES = {
     "train_final": PROCESSED_DATA_DIR / "train_final.parquet",
     "test_final": PROCESSED_DATA_DIR / "test_final.parquet",
 }
+
+# Phase 3 constants & output paths
+MODELS_CANDIDATES_DIR = MODELS_DIR / "candidates"
+MODELS_BEST_DIR = MODELS_DIR / "best_model"
+MODELS_PREPROCESSORS_DIR = MODELS_DIR / "preprocessors"
+MODELS_METADATA_DIR = MODELS_DIR / "metadata"
+
+PHASE3_REPORTS_DIR = REPORTS_DIR / "phase3"
+PHASE3_FIGURES_DIR = FIGURES_DIR / "phase3"
+PHASE3_SHAP_FIGURES_DIR = PHASE3_FIGURES_DIR / "shap"
+
+VALIDATION_SPLIT_RATIO = 0.20
+CV_FOLDS = 3
+OPTUNA_TRIALS = {
+    "logistic_regression": 10,
+    "random_forest": 15,
+    "xgboost": 15,
+    "lightgbm": 15,
+}
+DEFAULT_THRESHOLD = 0.50
+COST_FALSE_NEGATIVE = 10.0
+COST_FALSE_POSITIVE = 1.0
+SHAP_SAMPLE_SIZE = 1000
+PERMUTATION_SAMPLE_SIZE = 5000

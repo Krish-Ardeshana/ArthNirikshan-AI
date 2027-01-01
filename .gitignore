@@ -52,3 +52,9 @@ models/*.bin
 Thumbs.db
 .vscode/
 .idea/
+
+# Node.js / Frontend build
+node_modules/
+apps/frontend/dist/
+.pytest_cache/
+*.log

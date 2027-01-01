@@ -1,0 +1,128 @@
+{
+  "project": "ArthNirikshan AI",
+  "phase": "Phase 3: ML Model Development & Evaluation",
+  "generated_at_utc": "2026-12-31T22:31:46.917783+00:00",
+  "total_duration_seconds": 1435.04,
+  "data_metadata": {
+    "train_rows": 307511,
+    "test_rows": 48744,
+    "num_features": 220,
+    "num_numeric_features": 204,
+    "num_categorical_features": 16,
+    "train_columns_with_missing": 163,
+    "test_columns_with_missing": 157,
+    "infinite_values_train": 0,
+    "infinite_values_test": 0,
+    "X_train_memory_mb": 281.23,
+    "X_test_memory_mb": 44.56
+  },
+  "split_metadata": {
+    "total_samples": 307511,
+    "train_samples": 246008,
+    "val_samples": 61503,
+    "val_size_ratio": 0.2,
+    "random_state": 42,
+    "train_class_0_count": 226148,
+    "train_class_1_count": 19860,
+    "train_positive_rate": 0.080729,
+    "val_class_0_count": 56538,
+    "val_class_1_count": 4965,
+    "val_positive_rate": 0.080728
+  },
+  "best_model": {
+    "best_model_name": "lightgbm",
+    "primary_metric": "pr_auc",
+    "best_pr_auc": 0.285915,
+    "best_roc_auc": 0.786531,
+    "pr_auc_gap_over_runner_up": 0.00413,
+    "selection_rationale": "Selected 'lightgbm' based on highest validation PR-AUC (0.2859) and ROC-AUC (0.7865). Runner-up 'xgboost' achieved PR-AUC=0.2818 (gap=0.0041).",
+    "winner_metrics": {
+      "threshold": 0.5,
+      "roc_auc": 0.786531,
+      "pr_auc": 0.285915,
+      "precision": 0.196004,
+      "recall": 0.671702,
+      "f1_score": 0.303458,
+      "balanced_accuracy": 0.71487,
+      "specificity": 0.758039,
+      "log_loss": 0.501643,
+      "brier_score": 0.166463,
+      "tn": 42858,
+      "fp": 13680,
+      "fn": 1630,
+      "tp": 3335,
+      "model_name": "lightgbm",
+      "imbalance_strategy": "scale_pos_weight=11.39",
+      "train_duration_sec": 16.81,
+      "predict_duration_sec": 0.447
+    }
+  },
+  "top_10_shap_features": [
+    {
+      "feature_name": "EXT_SOURCE_MEAN",
+      "mean_abs_shap": 0.45125073526966153,
+      "mean_signed_shap": -0.03242340082711652,
+      "rank": 1
+    },
+    {
+      "feature_name": "POS_INSTALLMENTS_REMAINING_MEAN",
+      "mean_abs_shap": 0.11364754055460713,
+      "mean_signed_shap": 0.014843147414787561,
+      "rank": 2
+    },
+    {
+      "feature_name": "GOODS_PRICE_TO_CREDIT",
+      "mean_abs_shap": 0.11211811265502837,
+      "mean_signed_shap": -0.0038996785049615523,
+      "rank": 3
+    },
+    {
+      "feature_name": "INSTALLMENT_EARLY_COUNT",
+      "mean_abs_shap": 0.0921892494535869,
+      "mean_signed_shap": 0.0016353853823769403,
+      "rank": 4
+    },
+    {
+      "feature_name": "INSTALLMENT_PAYMENT_RATIO",
+      "mean_abs_shap": 0.08495802175097263,
+      "mean_signed_shap": -0.010065238610549853,
+      "rank": 5
+    },
+    {
+      "feature_name": "PREV_CNT_PAYMENT_MEAN",
+      "mean_abs_shap": 0.08461525476959882,
+      "mean_signed_shap": 0.0040105295203519,
+      "rank": 6
+    },
+    {
+      "feature_name": "CODE_GENDER_M",
+      "mean_abs_shap": 0.08116394206624256,
+      "mean_signed_shap": -0.00571321108164368,
+      "rank": 7
+    },
+    {
+      "feature_name": "AMT_GOODS_PRICE",
+      "mean_abs_shap": 0.081074303762857,
+      "mean_signed_shap": 0.0094329582959735,
+      "rank": 8
+    },
+    {
+      "feature_name": "INSTALLMENT_MAX_DELAY",
+      "mean_abs_shap": 0.07440808729044351,
+      "mean_signed_shap": -0.00521550933583411,
+      "rank": 9
+    },
+    {
+      "feature_name": "NAME_EDUCATION_TYPE_Higher education",
+      "mean_abs_shap": 0.07384610253720253,
+      "mean_signed_shap": 0.00023776549293058418,
+      "rank": 10
+    }
+  ],
+  "test_predictions_summary": {
+    "rows": 48744,
+    "min_prob": 0.010054,
+    "mean_prob": 0.35132187405629406,
+    "max_prob": 0.944021
+  }
+}
