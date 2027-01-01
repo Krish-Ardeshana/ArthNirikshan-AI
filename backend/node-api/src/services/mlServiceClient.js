@@ -18,7 +18,7 @@ function validateMlResponse(data) {
   return data;
 }
 
-export async function requestMlPrediction({ assessmentReference, applicantForm, requestId }) {
+export async function requestMlPrediction({ assessmentReference, applicantForm = null, rawFeatures = null, requestId }) {
   if (!env.mlServiceSecret) {
     const err = new Error("ML_SERVICE_SECRET is not configured.");
     err.statusCode = 503;
@@ -27,7 +27,7 @@ export async function requestMlPrediction({ assessmentReference, applicantForm, 
 
   const payload = {
     assessment_reference: assessmentReference,
-    applicant_form: applicantForm,
+    ...(rawFeatures ? { raw_features: rawFeatures } : { applicant_form: applicantForm }),
     metadata: { request_id: requestId },
   };
 

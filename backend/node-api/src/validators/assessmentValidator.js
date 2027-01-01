@@ -5,6 +5,17 @@ export function validateAssessmentInput(body) {
     return { error: "Request body must be a JSON object." };
   }
 
+  if (body.raw_features !== undefined) {
+    if (!body.raw_features || typeof body.raw_features !== "object" || Array.isArray(body.raw_features)) {
+      return { error: "raw_features must be a JSON object mapping feature names to values." };
+    }
+    const keys = Object.keys(body.raw_features);
+    if (keys.length === 0 || keys.length > 250) {
+      return { error: "raw_features must contain between 1 and 250 features." };
+    }
+    return { mode: "raw_features", rawFeatures: body.raw_features };
+  }
+
   const ageYears = Number(body.age_years);
   const codeGender = String(body.code_gender || "").trim().toUpperCase();
   const amtIncomeTotal = Number(body.amt_income_total);

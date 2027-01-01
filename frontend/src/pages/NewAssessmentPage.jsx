@@ -28,12 +28,45 @@ const INITIAL_FORM = {
 };
 
 export function NewAssessmentPage() {
+  const [inputMode, setInputMode] = useState("form");
+  const [rawJsonText, setRawJsonText] = useState("");
   const [form, setForm] = useState(INITIAL_FORM);
   const [error, setError] = useState("");
   const [submitting, setSubmitting] = useState(false);
   const navigate = useNavigate();
 
   const updateField = (key, value) => setForm((prev) => ({ ...prev, [key]: value }));
+
+  const handleJsonFileUpload = (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => setRawJsonText(String(reader.result || ""));
+    reader.readAsText(file);
+  };
+
+  const handleRawSubmit = async (e) => {
+    e.preventDefault();
+    setError("");
+    let parsed;
+    try {
+      parsed = JSON.parse(rawJsonText);
+    } catch {
+      return setError("Invalid JSON format. Please provide a valid 220-feature JSON object.");
+    }
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+      return setError("JSON must be an object mapping feature names to values.");
+    }
+    setSubmitting(true);
+    try {
+      const res = await assessmentApi.create({ raw_features: parsed });
+      navigate(`/assessments/${res.assessment._id}`, { state: { assessment: res.assessment } });
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setSubmitting(false);
+    }
+  };
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -75,12 +108,56 @@ export function NewAssessmentPage() {
   return (
     <div style={{ maxWidth: 920, margin: "0 auto" }}>
       <h1 style={{ marginBottom: 6 }}>New Credit Risk Assessment</h1>
-      <p className="form-hint" style={{ marginBottom: 22 }}>
-        Complete all 7 applicant sections to generate a model-based default risk estimate and SHAP explanation.
+      <p className="form-hint" style={{ marginBottom: 16 }}>
+        Choose between the 7-section applicant form (37 features) or Full 220-Feature Credit Profile JSON for full model discrimination.
       </p>
+
+      <div style={{ display: "flex", gap: 10, marginBottom: 20, flexWrap: "wrap" }}>
+        <button
+          type="button"
+          className={`btn ${inputMode === "form" ? "btn-primary" : "btn-secondary"}`}
+          onClick={() => setInputMode("form")}
+        >
+          7-Section Applicant Form (37 Features)
+        </button>
+        <button
+          type="button"
+          className={`btn ${inputMode === "raw" ? "btn-primary" : "btn-secondary"}`}
+          onClick={() => setInputMode("raw")}
+        >
+          Full 220-Feature Credit Profile (JSON)
+        </button>
+      </div>
 
       {error && <div className="alert-error">{error}</div>}
 
+      {inputMode === "raw" ? (
+        <form onSubmit={handleRawSubmit} className="card" style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+          <h3>Full 220-Feature Credit Profile (JSON Upload or Paste)</h3>
+          <p className="form-hint">
+            Upload a 220-feature JSON file (e.g., generated via <code>ml-project/src/export_sample_record.py</code>) or paste JSON below to evaluate with full bureau, previous-loan, installment, POS, and credit-card history.
+          </p>
+          <div className="form-group">
+            <label className="form-label" htmlFor="rawJsonFile">Upload JSON File</label>
+            <input id="rawJsonFile" type="file" accept=".json,application/json" onChange={handleJsonFileUpload} />
+          </div>
+          <div className="form-group">
+            <label className="form-label" htmlFor="rawJsonText">Feature JSON Payload</label>
+            <textarea
+              id="rawJsonText"
+              className="form-input"
+              rows={12}
+              value={rawJsonText}
+              onChange={(e) => setRawJsonText(e.target.value)}
+              placeholder='{"AMT_INCOME_TOTAL": 180000, "AMT_CREDIT": 450000, ...}'
+              required
+            />
+          </div>
+          <button type="submit" className="btn btn-primary" disabled={submitting}>
+            {submitting ? "Running Full 220-Feature ML Assessment..." : "Submit Full 220-Feature Assessment"}
+          </button>
+        </form>
+      ) : (
       <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: 20 }}>
         <div className="card">
           <h3 style={{ marginBottom: 14 }}>1. Personal Information</h3>
@@ -258,6 +335,7 @@ export function NewAssessmentPage() {
           {submitting ? "Running ML Risk Assessment..." : "Submit Credit Risk Assessment"}
         </button>
       </form>
+      )}
     </div>
   );
 }
