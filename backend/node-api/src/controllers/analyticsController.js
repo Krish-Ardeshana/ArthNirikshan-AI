@@ -238,7 +238,7 @@ export async function getMonitoringSummary(req, res, next) {
     const dbCount = await PredictionMonitoring.countDocuments({});
     let driftBaseline = null;
     try {
-      const raw = await fs.readFile(path.join(REPO_ROOT, "reports/phase5/drift_baseline.json"), "utf-8");
+      const raw = await fs.readFile(path.join(REPO_ROOT, "ml-project/reports/phase5/drift_baseline.json"), "utf-8");
       driftBaseline = JSON.parse(raw);
     } catch {
       driftBaseline = null;
@@ -261,8 +261,8 @@ export async function getMonitoringSummary(req, res, next) {
 export async function getResponsibleAiSummary(req, res, next) {
   try {
     const [fairnessRaw, coverageRaw] = await Promise.all([
-      fs.readFile(path.join(REPO_ROOT, "reports/phase5/fairness_summary.json"), "utf-8").catch(() => null),
-      fs.readFile(path.join(REPO_ROOT, "reports/phase5/feature_coverage_summary.json"), "utf-8").catch(() => null),
+      fs.readFile(path.join(REPO_ROOT, "ml-project/reports/phase5/fairness_summary.json"), "utf-8").catch(() => null),
+      fs.readFile(path.join(REPO_ROOT, "ml-project/reports/phase5/feature_coverage_summary.json"), "utf-8").catch(() => null),
     ]);
 
     return res.json({

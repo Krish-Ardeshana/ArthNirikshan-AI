@@ -13,7 +13,7 @@ fi
 
 mkdir -p "${BACKUP_DIR}"
 mongodump --uri="${MONGODB_URI}" --archive="${BACKUP_DIR}/mongodb_${TIMESTAMP}.archive.gz" --gzip
-tar -czf "${BACKUP_DIR}/models_${TIMESTAMP}.tar.gz" -C /opt/arthnirikshan-ai models/best_model models/preprocessors models/metadata
+tar -czf "${BACKUP_DIR}/models_${TIMESTAMP}.tar.gz" -C /opt/arthnirikshan-ai ml-project/models/best_model ml-project/models/preprocessors ml-project/models/metadata
 
 echo "Pruning backups older than ${RETENTION_DAYS} days..."
 find /var/backups/arthnirikshan -maxdepth 1 -type d -mtime +"${RETENTION_DAYS}" -exec rm -rf {} +

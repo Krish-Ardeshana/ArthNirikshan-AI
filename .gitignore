@@ -5,56 +5,39 @@ __pycache__/
 *.so
 .Python
 build/
-develop-eggs/
 dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
 *.egg-info/
-.installed.cfg
-*.egg
-
-# Virtual environments
 .venv/
 venv/
 ENV/
-env/
+.pytest_cache/
 
-# Jupyter Notebook
-.ipynb_checkpoints/
-*/.ipynb_checkpoints/*
+# Node.js / Frontend
+node_modules/
+frontend/dist/
 
 # Environment variables & secrets
 .env
 .env.local
 .env.*.local
 
-# Raw and processed data (large Kaggle CSVs)
-data/raw/*.csv
-data/raw/*.zip
-data/processed/*.csv
-data/processed/*.parquet
+# Raw & processed datasets (large Kaggle CSVs & Parquets)
+ml-project/data/raw/*.csv
+ml-project/data/raw/*.zip
+ml-project/data/processed/*.csv
+ml-project/data/processed/*.parquet
 
-# Models
-models/*.pkl
-models/*.joblib
-models/*.json
-models/*.bin
+# Database backups & dumps
+database/backups/*
+!database/backups/.gitkeep
+*.archive.gz
+*.dump
 
-# OS / IDE
+# Logs & temp
+*.log
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
-
-# Node.js / Frontend build
-node_modules/
-apps/frontend/dist/
-.pytest_cache/
-*.log
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*

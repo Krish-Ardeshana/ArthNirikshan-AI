@@ -10,8 +10,8 @@ import pandas as pd
 import pytest
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-SRC_DIR = REPO_ROOT / "src"
-ML_DIR = REPO_ROOT / "apps" / "ml-service"
+SRC_DIR = REPO_ROOT / "ml-project" / "src"
+ML_DIR = REPO_ROOT / "backend" / "ml-service"
 for p in [str(SRC_DIR), str(ML_DIR)]:
     if p not in sys.path:
         sys.path.insert(0, p)

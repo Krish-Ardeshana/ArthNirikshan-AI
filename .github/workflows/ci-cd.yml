@@ -18,11 +18,11 @@ jobs:
       - name: Install Python dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
-          pip install -r apps/ml-service/requirements.txt
-      - name: Run ML & Responsible AI unit tests
+          pip install -r ml-project/requirements.txt
+          pip install -r backend/ml-service/requirements.txt
+      - name: Run ML & FastAPI service unit tests
         run: |
-          pytest tests/ -v
+          pytest tests/ backend/ml-service/tests/ -v
 
   backend-tests:
     runs-on: ubuntu-latest
@@ -32,7 +32,7 @@ jobs:
         with:
           node-version: "22"
       - name: Install & test Node.js backend
-        working-directory: apps/backend
+        working-directory: backend/node-api
         run: |
           npm ci
           npm test
@@ -45,7 +45,7 @@ jobs:
         with:
           node-version: "22"
       - name: Install, test & build React frontend
-        working-directory: apps/frontend
+        working-directory: frontend
         run: |
           npm ci
           npm test
@@ -67,7 +67,7 @@ jobs:
           script: |
             cd /opt/arthnirikshan-ai
             git pull origin main
-            cd apps/backend && npm ci --omit=dev
+            cd backend/node-api && npm ci --omit=dev
             pm2 reload deploy/pm2/ecosystem.config.cjs --env production
             sudo systemctl restart arthnirikshan-ml
             sleep 5

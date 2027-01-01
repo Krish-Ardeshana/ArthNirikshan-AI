@@ -175,14 +175,14 @@ def evaluate_drift(current_df: pd.DataFrame, baseline: dict[str, Any]) -> dict[s
 
 
 def generate_drift_baseline_reports() -> dict[str, Any]:
-    """Generate reports/phase5/drift_baseline.json and drift_monitoring_report.md."""
+    """Generate ml-project/reports/phase5/drift_baseline.json and drift_monitoring_report.md."""
     repo_root = Path(__file__).resolve().parent.parent.parent.parent.parent
-    src_dir = repo_root / "src"
+    src_dir = repo_root / "ml-project" / "src"
     if str(src_dir) not in sys.path:
         sys.path.insert(0, str(src_dir))
 
-    train_pq = repo_root / "data" / "processed" / "train_final.parquet"
-    out_dir = repo_root / "reports" / "phase5"
+    train_pq = repo_root / "ml-project" / "data" / "processed" / "train_final.parquet"
+    out_dir = repo_root / "ml-project" / "reports" / "phase5"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     baseline = build_reference_baseline(train_pq)

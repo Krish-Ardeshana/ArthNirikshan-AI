@@ -2,7 +2,7 @@ module.exports = {
   apps: [
     {
       name: "arthnirikshan-backend",
-      cwd: "/opt/arthnirikshan-ai/apps/backend",
+      cwd: "/opt/arthnirikshan-ai/backend/node-api",
       script: "server.js",
       instances: 1,
       autorestart: true,

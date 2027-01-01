@@ -29,12 +29,12 @@ class Settings:
     LOG_LEVEL: str = os.getenv("LOG_LEVEL", "INFO")
     ML_SERVICE_SECRET: str = os.getenv("ML_SERVICE_SECRET", "")
 
-    ML_MODEL_PATH: Path = _resolve_path("ML_MODEL_PATH", "models/best_model/best_model.joblib")
-    MODEL_METADATA_PATH: Path = _resolve_path("MODEL_METADATA_PATH", "models/best_model/model_metadata.json")
-    FEATURE_NAMES_PATH: Path = _resolve_path("FEATURE_NAMES_PATH", "models/best_model/feature_names.json")
-    THRESHOLD_CONFIG_PATH: Path = _resolve_path("THRESHOLD_CONFIG_PATH", "models/best_model/threshold_config.json")
-    FEATURE_DICTIONARY_PATH: Path = _resolve_path("FEATURE_DICTIONARY_PATH", "reports/feature_dictionary.csv")
-    SRC_ROOT_PATH: Path = _resolve_path("SRC_ROOT_PATH", "src")
+    ML_MODEL_PATH: Path = _resolve_path("ML_MODEL_PATH", "ml-project/models/best_model/best_model.joblib")
+    MODEL_METADATA_PATH: Path = _resolve_path("MODEL_METADATA_PATH", "ml-project/models/best_model/model_metadata.json")
+    FEATURE_NAMES_PATH: Path = _resolve_path("FEATURE_NAMES_PATH", "ml-project/models/best_model/feature_names.json")
+    THRESHOLD_CONFIG_PATH: Path = _resolve_path("THRESHOLD_CONFIG_PATH", "ml-project/models/best_model/threshold_config.json")
+    FEATURE_DICTIONARY_PATH: Path = _resolve_path("FEATURE_DICTIONARY_PATH", "ml-project/reports/feature_dictionary.csv")
+    SRC_ROOT_PATH: Path = _resolve_path("SRC_ROOT_PATH", "ml-project/src")
 
     # Configurable risk category thresholds (model-generated indicators, not lending decisions)
     RISK_LOW_MAX: float = float(os.getenv("RISK_LOW_MAX", "0.25"))
