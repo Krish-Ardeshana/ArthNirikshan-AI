@@ -1,4 +1,8 @@
-const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || "http://localhost:5000/api").replace(/\/$/, "");
+const rawBaseUrl = import.meta.env.VITE_API_BASE_URL || (import.meta.env.DEV ? "http://localhost:5000/api" : "");
+if (!rawBaseUrl) {
+  throw new Error("VITE_API_BASE_URL is not configured for production.");
+}
+const API_BASE_URL = rawBaseUrl.replace(/\/$/, "");
 
 export function getStoredToken() {
   return localStorage.getItem("arthnirikshan_token");

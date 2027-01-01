@@ -1,11 +1,12 @@
 import mongoose from "mongoose";
 import { createApp } from "./src/app.js";
 import { connectDatabase } from "./src/config/db.js";
-import { env } from "./src/config/env.js";
+import { env, validateRequiredEnv } from "./src/config/env.js";
 import { logger } from "./src/utils/logger.js";
 
 async function startServer() {
   try {
+    validateRequiredEnv();
     await connectDatabase();
     const app = createApp();
     const server = app.listen(env.port, () => {

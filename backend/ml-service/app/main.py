@@ -19,6 +19,7 @@ logging.basicConfig(
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    settings.validate()
     model_service.load()
     yield
 

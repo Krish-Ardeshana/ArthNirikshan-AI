@@ -133,3 +133,11 @@ test("Security: Analytics, Monitoring, Export, and Oversized Payload enforcement
   const bigRes = await request(app).post("/api/auth/login").send(bigBody);
   assert.equal(bigRes.status, 413);
 });
+
+test("Environment validation throws when required variables are missing", async () => {
+  const { validateRequiredEnv } = await import("../src/config/env.js");
+  assert.throws(
+    () => validateRequiredEnv({ mongodbUri: "", jwtSecret: "", mlServiceSecret: "", nodeEnv: "development" }),
+    /Missing required environment variable/
+  );
+});

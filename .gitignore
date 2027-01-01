@@ -18,8 +18,13 @@ frontend/dist/
 
 # Environment variables & secrets
 .env
-.env.local
-.env.*.local
+.env.*
+!.env.example
+!.env.*.example
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.*.example
 
 # Raw & processed datasets (large Kaggle CSVs & Parquets)
 ml-project/data/raw/*.csv

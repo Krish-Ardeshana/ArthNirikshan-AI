@@ -75,3 +75,9 @@ node database/seeds/seed_development.js
 .\.venv\Scripts\python.exe ml-project/src/run_training.py
 .\.venv\Scripts\python.exe -m pytest tests/ -v
 ```
+
+---
+
+## Environment & URL Security
+
+See [docs/ENVIRONMENT_SETUP.md](docs/ENVIRONMENT_SETUP.md) for the complete environment variable reference, MongoDB Atlas least-privilege setup, Vercel/VPS configuration, and secret rotation procedures.
